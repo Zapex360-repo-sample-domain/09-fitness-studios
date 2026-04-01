@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Iron & Grit Strength Studio — Portland's premier powerlifting and competition prep gym. Serious training for serious lifters. Claim your free session today.">
+    <meta name="keywords" content="powerlifting gym Portland, strength training, competition prep, Olympic lifting, strongman training">
+    <meta name="author" content="Iron & Grit Strength Studio">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Iron & Grit Strength Studio | Portland's Premier Powerlifting Gym">
+    <meta property="og:description" content="Where strength is forged. Competition-level powerlifting, Olympic lifting, and strongman training in Portland, OR.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80">
+    <title>Iron & Grit Strength Studio | Portland's Premier Powerlifting Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Iron & Grit Strength Studio",
+        "description": "Portland's premier powerlifting and competition prep gym for serious lifters.",
+        "url": "https://ironandgrit.com",
+        "telephone": "(503) 555-0147",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "742 NW Industrial Ave",
+            "addressLocality": "Portland",
+            "addressRegion": "OR",
+            "postalCode": "97209",
+            "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "05:00", "closes": "22:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "06:00", "closes": "20:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "18:00" }
+        ],
+        "priceRange": "$89 - $159/month",
+        "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80"
+    }
+    </script>
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --charcoal: #1C1C1E;
+            --gunmetal: #2D2D30;
+            --copper: #C97B4B;
+            --orange: #E8743B;
+            --silver: #B8B8BC;
+            --off-white: #F2F0ED;
+            --muted: #9A9A9D;
+            --forest: #2E7D32;
+            --gold: #FFD700;
+            --silver-medal: #C0C0C0;
+            --bronze: #CD7F32;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--charcoal);
+            color: var(--off-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        ul { list-style: none; }
+
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .section-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--copper);
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 20px;
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==================== NAV ==================== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: background 0.3s, padding 0.3s, box-shadow 0.3s;
+        }
+        .nav.scrolled {
+            background: rgba(28, 28, 30, 0.97);
+            padding: 10px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 900;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            color: var(--off-white);
+        }
+        .nav-logo svg { flex-shrink: 0; }
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        .nav-links a {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--silver);
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: var(--copper); }
+        .nav-cta {
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 10px 24px;
+            background: var(--copper);
+            color: var(--charcoal);
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            clip-path: polygon(0 0, 100% 0, 96% 100%, 4% 100%);
+        }
+        .nav-cta:hover { background: var(--orange); transform: translateY(-1px); }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            background: none;
+            border: none;
+        }
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 2px;
+            background: var(--off-white);
+            transition: transform 0.3s, opacity 0.3s;
+        }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 300px;
+            height: 100vh;
+            background: var(--gunmetal);
+            z-index: 999;
+            padding: 80px 32px 32px;
+            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .mobile-menu.open { right: 0; }
+        .mobile-menu a {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            color: var(--off-white);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            transition: color 0.3s;
+        }
+        .mobile-menu a:hover { color: var(--copper); }
+        .mobile-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s;
+        }
+        .mobile-overlay.open { opacity: 1; visibility: visible; }
+
+        @media (max-width: 1024px) {
+            .nav-links, .nav > .nav-inner > .nav-cta { display: none; }
+            .hamburger { display: flex; }
+        }
+
+        /* ==================== HERO ==================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            position: relative;
+        }
+        .hero-image {
+            width: 55%;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, transparent 60%, var(--charcoal) 100%),
+                        linear-gradient(to bottom, rgba(28,28,30,0.3) 0%, transparent 30%);
+        }
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -40px;
+            width: 80px;
+            height: 100%;
+            background: var(--copper);
+            transform: skewX(-4deg);
+            z-index: 2;
+            opacity: 0.9;
+        }
+        .hero-content {
+            width: 45%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 120px 60px 80px 40px;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-tag {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.25em;
+            color: var(--copper);
+            margin-bottom: 24px;
+        }
+        .hero-heading {
+            font-size: clamp(2.8rem, 5.5vw, 5rem);
+            color: var(--off-white);
+            margin-bottom: 20px;
+        }
+        .hero-heading span {
+            display: block;
+            background: linear-gradient(135deg, var(--copper), var(--orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-sub {
+            font-size: 1.05rem;
+            color: var(--muted);
+            max-width: 440px;
+            margin-bottom: 36px;
+            line-height: 1.7;
+        }
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+        .btn-copper {
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 14px 36px;
+            background: linear-gradient(135deg, var(--copper), var(--orange));
+            color: var(--charcoal);
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.3s;
+            clip-path: polygon(0 0, 100% 0, 96% 100%, 4% 100%);
+        }
+        .btn-copper:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,123,75,0.4); }
+        .btn-outline {
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 14px 36px;
+            background: transparent;
+            color: var(--off-white);
+            border: 2px solid var(--silver);
+            cursor: pointer;
+            transition: border-color 0.3s, color 0.3s;
+        }
+        .btn-outline:hover { border-color: var(--copper); color: var(--copper); }
+        .hero-stats {
+            display: flex;
+            gap: 32px;
+        }
+        .hero-stat { text-align: center; }
+        .hero-stat-num {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--copper);
+        }
+        .hero-stat-label {
+            font-size: 0.75rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        @media (max-width: 1024px) {
+            .hero { flex-direction: column; }
+            .hero-image { width: 100%; height: 50vh; }
+            .hero-image::before { display: none; }
+            .hero-image::after {
+                background: linear-gradient(to bottom, transparent 40%, var(--charcoal) 100%);
+            }
+            .hero-content { width: 100%; padding: 40px 24px 60px; }
+        }
+        @media (max-width: 768px) {
+            .hero-image { height: 40vh; }
+            .hero-stats { gap: 20px; }
+            .hero-stat-num { font-size: 1.4rem; }
+        }
+
+        /* ==================== TICKER ==================== */
+        .ticker {
+            background: var(--gunmetal);
+            padding: 18px 0;
+            overflow: hidden;
+            border-top: 2px solid rgba(201,123,75,0.3);
+            border-bottom: 2px solid rgba(201,123,75,0.3);
+        }
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 20s linear infinite;
+        }
+        .ticker-item {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--copper);
+            white-space: nowrap;
+            padding: 0 24px;
+            opacity: 0.85;
+        }
+        .ticker-dot {
+            font-size: 1.6rem;
+            color: var(--silver);
+            opacity: 0.3;
+            padding: 0 8px;
+        }
+        @keyframes tickerScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* ==================== PHILOSOPHY ==================== */
+        .philosophy {
+            padding: 100px 0;
+            position: relative;
+            background:
+                repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255,255,255,0.015) 60px, rgba(255,255,255,0.015) 61px),
+                var(--charcoal);
+        }
+        .philosophy::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 60px;
+            background: linear-gradient(to bottom, var(--copper), transparent);
+        }
+        .philosophy-quote {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 64px;
+        }
+        .philosophy-quote blockquote {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--off-white);
+            position: relative;
+            padding: 0 20px;
+        }
+        .philosophy-quote blockquote::before {
+            content: '\201C';
+            font-size: 6rem;
+            color: var(--copper);
+            opacity: 0.3;
+            position: absolute;
+            top: -40px;
+            left: -10px;
+            font-family: Georgia, serif;
+        }
+        .philosophy-cols {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .philosophy-col {
+            text-align: center;
+            padding: 40px 24px;
+            border: 1px solid rgba(255,255,255,0.06);
+            background: rgba(45,45,48,0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        .philosophy-col::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--copper), transparent);
+        }
+        .philosophy-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .philosophy-icon svg { color: var(--copper); }
+        .philosophy-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--off-white);
+        }
+        .philosophy-col p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+        @media (max-width: 768px) {
+            .philosophy-cols { grid-template-columns: 1fr; gap: 24px; }
+        }
+
+        /* ==================== PROGRAMS ACCORDION ==================== */
+        .programs {
+            padding: 100px 0;
+            background: var(--gunmetal);
+            position: relative;
+        }
+        .programs::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: repeating-linear-gradient(-45deg, transparent, transparent 20px, rgba(201,123,75,0.03) 20px, rgba(201,123,75,0.03) 21px);
+            pointer-events: none;
+        }
+        .programs-header { margin-bottom: 48px; }
+        .accordion { display: flex; flex-direction: column; gap: 4px; }
+        .accordion-item {
+            background: rgba(28,28,30,0.6);
+            border-left: 4px solid transparent;
+            transition: border-color 0.3s, background 0.3s;
+            overflow: hidden;
+        }
+        .accordion-item.active {
+            border-left-color: var(--copper);
+            background: rgba(28,28,30,0.9);
+        }
+        .accordion-trigger {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 32px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--off-white);
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: color 0.3s;
+        }
+        .accordion-trigger:hover { color: var(--copper); }
+        .accordion-number {
+            font-size: 0.8rem;
+            color: var(--copper);
+            margin-right: 20px;
+            font-weight: 600;
+        }
+        .accordion-icon {
+            width: 24px;
+            height: 24px;
+            position: relative;
+            flex-shrink: 0;
+        }
+        .accordion-icon::before,
+        .accordion-icon::after {
+            content: '';
+            position: absolute;
+            background: var(--copper);
+            transition: transform 0.3s;
+        }
+        .accordion-icon::before {
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            transform: translateY(-50%);
+        }
+        .accordion-icon::after {
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            transform: translateX(-50%);
+        }
+        .accordion-item.active .accordion-icon::after {
+            transform: translateX(-50%) rotate(90deg);
+        }
+        .accordion-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .accordion-body-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            padding: 0 32px 32px;
+            align-items: start;
+        }
+        .accordion-body-text p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        .accordion-body-text h4 {
+            font-size: 0.85rem;
+            color: var(--copper);
+            letter-spacing: 0.15em;
+            margin-bottom: 8px;
+        }
+        .accordion-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .accordion-feature-tag {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 6px 14px;
+            background: rgba(201,123,75,0.15);
+            color: var(--copper);
+            border: 1px solid rgba(201,123,75,0.3);
+        }
+        .accordion-coach {
+            font-size: 0.85rem;
+            color: var(--silver);
+        }
+        .accordion-coach strong { color: var(--off-white); }
+        .accordion-img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+        @media (max-width: 768px) {
+            .accordion-body-inner { grid-template-columns: 1fr; }
+            .accordion-trigger { padding: 18px 20px; font-size: 1.1rem; }
+        }
+
+        /* ==================== COACHES ==================== */
+        .coaches {
+            padding: 100px 0;
+            background: var(--charcoal);
+        }
+        .coaches-header { margin-bottom: 48px; }
+        .coaches-scroll {
+            display: flex;
+            gap: 24px;
+            overflow-x: auto;
+            padding-bottom: 24px;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: thin;
+            scrollbar-color: var(--copper) var(--gunmetal);
+        }
+        .coaches-scroll::-webkit-scrollbar { height: 6px; }
+        .coaches-scroll::-webkit-scrollbar-track { background: var(--gunmetal); }
+        .coaches-scroll::-webkit-scrollbar-thumb { background: var(--copper); border-radius: 3px; }
+        .coach-card {
+            flex: 0 0 320px;
+            scroll-snap-align: start;
+            background: var(--gunmetal);
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s;
+        }
+        .coach-card:hover { transform: translateY(-4px); }
+        .coach-card-img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+        }
+        .coach-card-body { padding: 24px; }
+        .coach-card-name { font-size: 1.4rem; margin-bottom: 4px; }
+        .coach-card-title {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--copper);
+            margin-bottom: 14px;
+        }
+        .coach-card-total {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+        .coach-card-total strong { color: var(--off-white); }
+        .coach-certs { display: flex; flex-wrap: wrap; gap: 6px; }
+        .coach-cert {
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 4px 10px;
+            background: rgba(184,184,188,0.1);
+            color: var(--silver);
+            border: 1px solid rgba(184,184,188,0.15);
+        }
+        .coach-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--copper), var(--orange));
+        }
+
+        /* ==================== RESULTS BOARD ==================== */
+        .results {
+            padding: 100px 0;
+            background: var(--gunmetal);
+        }
+        .results-header { margin-bottom: 48px; }
+        .results-table-wrap {
+            overflow-x: auto;
+            border: 1px solid rgba(201,123,75,0.25);
+        }
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 700px;
+        }
+        .results-table thead { background: rgba(201,123,75,0.12); }
+        .results-table th {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--copper);
+            padding: 16px 20px;
+            text-align: left;
+            border-bottom: 2px solid rgba(201,123,75,0.3);
+        }
+        .results-table td {
+            padding: 16px 20px;
+            font-size: 0.9rem;
+            color: var(--off-white);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .results-table tbody tr { transition: background 0.2s; }
+        .results-table tbody tr:hover { background: rgba(201,123,75,0.06); }
+        .badge {
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 4px 12px;
+            border-radius: 2px;
+        }
+        .badge-gold { background: rgba(255,215,0,0.15); color: var(--gold); border: 1px solid rgba(255,215,0,0.3); }
+        .badge-silver { background: rgba(192,192,192,0.12); color: var(--silver-medal); border: 1px solid rgba(192,192,192,0.25); }
+        .badge-bronze { background: rgba(205,127,50,0.15); color: var(--bronze); border: 1px solid rgba(205,127,50,0.3); }
+        .badge-record { background: rgba(46,125,50,0.15); color: #4CAF50; border: 1px solid rgba(46,125,50,0.3); }
+
+        /* ==================== MEMBERSHIP ==================== */
+        .membership {
+            padding: 100px 0;
+            background: var(--charcoal);
+        }
+        .membership-header { text-align: center; margin-bottom: 60px; }
+        .membership-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .membership-card {
+            background: var(--gunmetal);
+            padding: 48px 40px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.06);
+            transition: transform 0.3s;
+        }
+        .membership-card:hover { transform: translateY(-4px); }
+        .membership-card.featured {
+            border: 2px solid var(--copper);
+            box-shadow: 0 0 40px rgba(201,123,75,0.15);
+        }
+        .membership-card.featured::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: 20px;
+            right: -32px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            padding: 6px 40px;
+            background: var(--copper);
+            color: var(--charcoal);
+            transform: rotate(45deg);
+        }
+        .membership-tier {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--copper);
+            margin-bottom: 8px;
+        }
+        .membership-name { font-size: 2rem; margin-bottom: 8px; }
+        .membership-price {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--off-white);
+            margin-bottom: 4px;
+        }
+        .membership-price span { font-size: 1rem; font-weight: 400; color: var(--muted); }
+        .membership-period {
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin-bottom: 28px;
+        }
+        .membership-features {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .membership-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--off-white);
+        }
+        .membership-feature svg { flex-shrink: 0; color: var(--copper); }
+        .membership-feature.disabled { color: var(--muted); opacity: 0.5; }
+        .membership-feature.disabled svg { color: var(--muted); }
+        .membership-btn {
+            width: 100%;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .membership-btn-primary {
+            background: linear-gradient(135deg, var(--copper), var(--orange));
+            color: var(--charcoal);
+        }
+        .membership-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(201,123,75,0.4); }
+        .membership-btn-secondary {
+            background: transparent;
+            color: var(--off-white);
+            border: 2px solid var(--silver);
+        }
+        .membership-btn-secondary:hover { border-color: var(--copper); color: var(--copper); }
+        @media (max-width: 768px) {
+            .membership-grid { grid-template-columns: 1fr; max-width: 420px; }
+            .membership-card { padding: 36px 28px; }
+        }
+
+        /* ==================== GALLERY ==================== */
+        .gallery {
+            padding: 100px 0;
+            background: var(--gunmetal);
+        }
+        .gallery-header { margin-bottom: 48px; }
+        .gallery-masonry {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 200px;
+            gap: 8px;
+        }
+        .gallery-item {
+            overflow: hidden;
+            position: relative;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .gallery-item:hover img { transform: scale(1.05); }
+        .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+        .gallery-item:nth-child(4) { grid-column: span 2; }
+        @media (max-width: 768px) {
+            .gallery-masonry { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+            .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+            .gallery-item:nth-child(4) { grid-column: span 1; }
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials {
+            padding: 100px 0;
+            background: var(--charcoal);
+        }
+        .testimonials-header { text-align: center; margin-bottom: 60px; }
+        .testimonial-spotlight {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            min-height: 300px;
+        }
+        .testimonial-slide {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        .testimonial-slide.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .testimonial-avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 24px;
+            border: 3px solid var(--copper);
+        }
+        .testimonial-text {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            line-height: 1.8;
+            color: var(--off-white);
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+        .testimonial-name {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--copper);
+            margin-bottom: 4px;
+        }
+        .testimonial-meta { font-size: 0.85rem; color: var(--muted); }
+        .testimonial-prs {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+        .testimonial-pr {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--silver);
+        }
+        .testimonial-pr span { color: var(--copper); font-weight: 800; }
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 40px;
+        }
+        .testimonial-arrow {
+            width: 48px;
+            height: 48px;
+            border: 2px solid var(--silver);
+            background: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--silver);
+            transition: border-color 0.3s, color 0.3s;
+        }
+        .testimonial-arrow:hover { border-color: var(--copper); color: var(--copper); }
+
+        /* ==================== LOCATION & CTA ==================== */
+        .location {
+            padding: 100px 0;
+            background: var(--gunmetal);
+        }
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        .location-info h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            margin-bottom: 32px;
+        }
+        .location-map {
+            width: 100%;
+            height: 260px;
+            background: var(--charcoal);
+            border: 1px solid rgba(255,255,255,0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 28px;
+            overflow: hidden;
+        }
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(0.8) contrast(1.1);
+        }
+        .location-details {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .location-detail {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+        .location-detail svg { flex-shrink: 0; color: var(--copper); margin-top: 3px; }
+        .location-detail-label {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--copper);
+            margin-bottom: 2px;
+        }
+        .location-detail-value { font-size: 0.9rem; color: var(--off-white); }
+        .cta-form-section h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            margin-bottom: 8px;
+        }
+        .cta-form-sub {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 32px;
+        }
+        .cta-form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .cta-form input,
+        .cta-form select {
+            width: 100%;
+            padding: 14px 18px;
+            background: var(--charcoal);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--off-white);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            transition: border-color 0.3s;
+            outline: none;
+            border-radius: 0;
+        }
+        .cta-form input::placeholder { color: var(--muted); }
+        .cta-form input:focus,
+        .cta-form select:focus { border-color: var(--copper); }
+        .cta-form select { appearance: none; cursor: pointer; }
+        .cta-form-submit {
+            width: 100%;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--copper), var(--orange));
+            color: var(--charcoal);
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.3s;
+        }
+        .cta-form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,123,75,0.4); }
+        @media (max-width: 768px) {
+            .location-grid { grid-template-columns: 1fr; gap: 60px; }
+        }
+
+        /* ==================== FOOTER ==================== */
+        .footer {
+            padding: 48px 0 24px;
+            background: #141416;
+            border-top: 1px solid rgba(255,255,255,0.06);
+        }
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 900;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            color: var(--off-white);
+        }
+        .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+        .footer-links a {
+            font-size: 0.8rem;
+            color: var(--muted);
+            transition: color 0.3s;
+        }
+        .footer-links a:hover { color: var(--copper); }
+        .footer-social { display: flex; gap: 16px; }
+        .footer-social a { color: var(--muted); transition: color 0.3s; }
+        .footer-social a:hover { color: var(--copper); }
+        .footer-copy {
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--muted);
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.04);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="0" y="11" width="28" height="6" rx="1" fill="#C97B4B"/>
+                    <rect x="3" y="8" width="4" height="12" rx="1" fill="#B8B8BC"/>
+                    <rect x="21" y="8" width="4" height="12" rx="1" fill="#B8B8BC"/>
+                    <rect x="8" y="10" width="3" height="8" rx="0.5" fill="#F2F0ED"/>
+                    <rect x="17" y="10" width="3" height="8" rx="0.5" fill="#F2F0ED"/>
+                </svg>
+                Iron & Grit
+            </a>
+            <div class="nav-links">
+                <a href="#programs">Programs</a>
+                <a href="#coaches">Coaches</a>
+                <a href="#results">Results</a>
+                <a href="#membership">Membership</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="nav-cta">Start Your Trial</a>
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#programs" class="mobile-link">Programs</a>
+        <a href="#coaches" class="mobile-link">Coaches</a>
+        <a href="#results" class="mobile-link">Results</a>
+        <a href="#membership" class="mobile-link">Membership</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="btn-copper" style="text-align:center;margin-top:16px;">Start Your Trial</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80" alt="Iron & Grit Strength Studio interior with heavy lifting equipment" loading="eager">
+        </div>
+        <div class="hero-content">
+            <p class="hero-tag">EST. 2018 &bull; PORTLAND, OR</p>
+            <h1 class="hero-heading">WHERE STRENGTH IS <span>FORGED</span></h1>
+            <p class="hero-sub">This isn't a place to go through the motions. Iron & Grit is where serious lifters train for competition, shatter personal records, and push the limits of raw human power.</p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn-copper">Claim Free Session</a>
+                <a href="#programs" class="btn-outline">View Programs</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-num">1,200+</div>
+                    <div class="hero-stat-label">PRs Set</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num">47</div>
+                    <div class="hero-stat-label">Competition Wins</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num">8</div>
+                    <div class="hero-stat-label">National Qualifiers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+        <div class="ticker-track">
+            <span class="ticker-item">SQUAT</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">BENCH</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">DEADLIFT</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">COMPETE</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">DOMINATE</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">GRIND</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">LIFT HEAVY</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">NEVER QUIT</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">SQUAT</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">BENCH</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">DEADLIFT</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">COMPETE</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">DOMINATE</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">GRIND</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">LIFT HEAVY</span><span class="ticker-dot">&bull;</span>
+            <span class="ticker-item">NEVER QUIT</span><span class="ticker-dot">&bull;</span>
+        </div>
+    </div>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy">
+        <div class="container">
+            <div class="philosophy-quote fade-up">
+                <blockquote>We don't just build muscle. We build competitors.</blockquote>
+            </div>
+            <div class="philosophy-cols">
+                <div class="philosophy-col fade-up">
+                    <div class="philosophy-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5v14M18 5v14M3 7h3M18 7h3M3 17h3M18 17h3M8 7h8M8 17h8"/></svg>
+                    </div>
+                    <h3>Competition-First Training</h3>
+                    <p>Every program is built around meet preparation. We train with competition rules, competition standards, and competition intensity. If you're not preparing to step on the platform, you're leaving strength on the table.</p>
+                </div>
+                <div class="philosophy-col fade-up">
+                    <div class="philosophy-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h3>Progressive Overload Systems</h3>
+                    <p>No random workouts. No winging it. Our periodized programs follow proven progressive overload models that systematically increase your total, peak your strength for meets, and keep you healthy year-round.</p>
+                </div>
+                <div class="philosophy-col fade-up">
+                    <div class="philosophy-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Elite Coaching Staff</h3>
+                    <p>Our coaches have competed at the national and international level. They've stood on the platform under pressure, set records, and know exactly what it takes to get you there. No certifications-only coaches here.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="programs-header fade-up">
+                <p class="section-label">Training Programs</p>
+                <h2 class="section-title">Built for the Platform</h2>
+            </div>
+            <div class="accordion">
+                <div class="accordion-item active">
+                    <button class="accordion-trigger">
+                        <div style="display:flex;align-items:center;">
+                            <span class="accordion-number">01</span>
+                            Powerlifting Competition Prep
+                        </div>
+                        <div class="accordion-icon"></div>
+                    </button>
+                    <div class="accordion-body" style="max-height:600px;">
+                        <div class="accordion-body-inner">
+                            <div class="accordion-body-text">
+                                <p>Our flagship 12-16 week peaking program designed to maximize your competition total. Includes individualized programming, weekly coach check-ins, attempt selection strategy, and full meet-day support. This is the program that has produced 47 competition wins and 8 national qualifiers.</p>
+                                <h4>Schedule</h4>
+                                <p>Mon/Wed/Fri 6:00-8:00 PM &bull; Sat 9:00-11:00 AM</p>
+                                <h4>Key Features</h4>
+                                <div class="accordion-features">
+                                    <span class="accordion-feature-tag">Peaking Protocol</span>
+                                    <span class="accordion-feature-tag">Attempt Selection</span>
+                                    <span class="accordion-feature-tag">Meet Day Handling</span>
+                                    <span class="accordion-feature-tag">Video Review</span>
+                                </div>
+                                <p class="accordion-coach">Head Coach: <strong>Marcus "The Tank" Reeves</strong></p>
+                            </div>
+                            <img class="accordion-img" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80" alt="Powerlifting competition preparation training" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger">
+                        <div style="display:flex;align-items:center;">
+                            <span class="accordion-number">02</span>
+                            Strength Foundations
+                        </div>
+                        <div class="accordion-icon"></div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="accordion-body-text">
+                                <p>Not ready for the platform yet? This 8-week program builds your base with the squat, bench, and deadlift. We drill technique, build work capacity, and lay the groundwork for future competition. Every champion starts here.</p>
+                                <h4>Schedule</h4>
+                                <p>Tue/Thu 5:30-7:00 PM &bull; Sat 10:00 AM-12:00 PM</p>
+                                <h4>Key Features</h4>
+                                <div class="accordion-features">
+                                    <span class="accordion-feature-tag">Technique Clinic</span>
+                                    <span class="accordion-feature-tag">Progressive Loading</span>
+                                    <span class="accordion-feature-tag">Mobility Work</span>
+                                    <span class="accordion-feature-tag">Nutrition Guidance</span>
+                                </div>
+                                <p class="accordion-coach">Coach: <strong>Dani Kowalski, CSCS</strong></p>
+                            </div>
+                            <img class="accordion-img" src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80" alt="Strength foundations training" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger">
+                        <div style="display:flex;align-items:center;">
+                            <span class="accordion-number">03</span>
+                            Olympic Lifting
+                        </div>
+                        <div class="accordion-icon"></div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="accordion-body-text">
+                                <p>Clean & jerk. Snatch. The most technical lifts in strength sports demand precision coaching and relentless practice. Our Olympic lifting program develops explosive power, mobility, and the timing that separates good lifters from great ones.</p>
+                                <h4>Schedule</h4>
+                                <p>Mon/Wed/Fri 7:00-8:30 AM &bull; Sat 8:00-10:00 AM</p>
+                                <h4>Key Features</h4>
+                                <div class="accordion-features">
+                                    <span class="accordion-feature-tag">Snatch Development</span>
+                                    <span class="accordion-feature-tag">Clean & Jerk</span>
+                                    <span class="accordion-feature-tag">Positional Drills</span>
+                                    <span class="accordion-feature-tag">Slow-Mo Analysis</span>
+                                </div>
+                                <p class="accordion-coach">Coach: <strong>Yuki Tanaka, USAW-L2</strong></p>
+                            </div>
+                            <img class="accordion-img" src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800&q=80" alt="Olympic weightlifting training" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger">
+                        <div style="display:flex;align-items:center;">
+                            <span class="accordion-number">04</span>
+                            Strongman Training
+                        </div>
+                        <div class="accordion-icon"></div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="accordion-body-text">
+                                <p>Atlas stones. Log press. Farmer's walks. Tire flips. Our strongman program builds real-world brute strength with implements you won't find in any commercial gym. Compete in local and regional strongman shows or just become impossibly strong.</p>
+                                <h4>Schedule</h4>
+                                <p>Tue/Thu 6:30-8:30 PM &bull; Sun 10:00 AM-12:00 PM</p>
+                                <h4>Key Features</h4>
+                                <div class="accordion-features">
+                                    <span class="accordion-feature-tag">Implement Training</span>
+                                    <span class="accordion-feature-tag">Event Simulation</span>
+                                    <span class="accordion-feature-tag">Grip Strength</span>
+                                    <span class="accordion-feature-tag">Comp Prep</span>
+                                </div>
+                                <p class="accordion-coach">Coach: <strong>Big Jon Eriksen</strong></p>
+                            </div>
+                            <img class="accordion-img" src="https://images.unsplash.com/photo-1533681904393-9ab6ebed4d22?w=800&q=80" alt="Strongman training with heavy implements" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COACHES -->
+    <section class="coaches" id="coaches">
+        <div class="container">
+            <div class="coaches-header fade-up">
+                <p class="section-label">Our Coaches</p>
+                <h2 class="section-title">They've Done What You Want to Do</h2>
+            </div>
+            <div class="coaches-scroll">
+                <div class="coach-card fade-up">
+                    <img class="coach-card-img" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Coach Marcus Reeves" loading="lazy">
+                    <div class="coach-card-body">
+                        <h3 class="coach-card-name">Marcus Reeves</h3>
+                        <p class="coach-card-title">Head Coach &bull; Powerlifting</p>
+                        <p class="coach-card-total">Total: <strong>S: 650 / B: 425 / D: 710 = 1,785 lbs</strong></p>
+                        <div class="coach-certs">
+                            <span class="coach-cert">USAPL Coach</span>
+                            <span class="coach-cert">CSCS</span>
+                            <span class="coach-cert">IPF Referee</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="coach-card fade-up">
+                    <img class="coach-card-img" src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=600&q=80" alt="Coach Dani Kowalski" loading="lazy">
+                    <div class="coach-card-body">
+                        <h3 class="coach-card-name">Dani Kowalski</h3>
+                        <p class="coach-card-title">Strength Coach &bull; Foundations</p>
+                        <p class="coach-card-total">Total: <strong>S: 365 / B: 210 / D: 425 = 1,000 lbs</strong></p>
+                        <div class="coach-certs">
+                            <span class="coach-cert">CSCS</span>
+                            <span class="coach-cert">USAPL Competitor</span>
+                            <span class="coach-cert">Precision Nutrition</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="coach-card fade-up">
+                    <img class="coach-card-img" src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=600&q=80" alt="Coach Yuki Tanaka" loading="lazy">
+                    <div class="coach-card-body">
+                        <h3 class="coach-card-name">Yuki Tanaka</h3>
+                        <p class="coach-card-title">Olympic Lifting Coach</p>
+                        <p class="coach-card-total">Total: <strong>Snatch: 105kg / C&J: 135kg = 240kg</strong></p>
+                        <div class="coach-certs">
+                            <span class="coach-cert">USAW Level 2</span>
+                            <span class="coach-cert">National Competitor</span>
+                            <span class="coach-cert">Sport Science MS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="coach-card fade-up">
+                    <img class="coach-card-img" src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Coach Big Jon Eriksen" loading="lazy">
+                    <div class="coach-card-body">
+                        <h3 class="coach-card-name">Big Jon Eriksen</h3>
+                        <p class="coach-card-title">Strongman Coach</p>
+                        <p class="coach-card-total">Total: <strong>Log Press: 320 / Deadlift: 750 lbs</strong></p>
+                        <div class="coach-certs">
+                            <span class="coach-cert">NAS Competitor</span>
+                            <span class="coach-cert">3x Regional Champ</span>
+                            <span class="coach-cert">NSCA-CPT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS BOARD -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="results-header fade-up">
+                <p class="section-label">Competition Results</p>
+                <h2 class="section-title">The Scoreboard Doesn't Lie</h2>
+            </div>
+            <div class="results-table-wrap fade-up">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Athlete</th>
+                            <th>Competition</th>
+                            <th>Weight Class</th>
+                            <th>Placing</th>
+                            <th>Total</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Marcus Reeves</td>
+                            <td>Oregon State Championships 2025</td>
+                            <td>105kg</td>
+                            <td><span class="badge badge-gold">1st</span></td>
+                            <td>785kg</td>
+                            <td><span class="badge badge-record">State Record</span></td>
+                        </tr>
+                        <tr>
+                            <td>Sarah Chen</td>
+                            <td>Pacific Northwest Open 2025</td>
+                            <td>63kg</td>
+                            <td><span class="badge badge-gold">1st</span></td>
+                            <td>420kg</td>
+                            <td><span class="badge badge-record">PR</span></td>
+                        </tr>
+                        <tr>
+                            <td>Jake Morrison</td>
+                            <td>USAPL Raw Nationals 2025</td>
+                            <td>93kg</td>
+                            <td><span class="badge badge-silver">2nd</span></td>
+                            <td>702kg</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Dani Kowalski</td>
+                            <td>Oregon State Championships 2025</td>
+                            <td>72kg</td>
+                            <td><span class="badge badge-gold">1st</span></td>
+                            <td>455kg</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Tommy Nguyen</td>
+                            <td>Pacific Northwest Open 2025</td>
+                            <td>83kg</td>
+                            <td><span class="badge badge-bronze">3rd</span></td>
+                            <td>620kg</td>
+                            <td><span class="badge badge-record">PR</span></td>
+                        </tr>
+                        <tr>
+                            <td>Elena Vasquez</td>
+                            <td>Rose City Invitational 2025</td>
+                            <td>57kg</td>
+                            <td><span class="badge badge-gold">1st</span></td>
+                            <td>385kg</td>
+                            <td><span class="badge badge-record">Meet Record</span></td>
+                        </tr>
+                        <tr>
+                            <td>Chris Park</td>
+                            <td>USAPL Raw Nationals 2025</td>
+                            <td>120kg</td>
+                            <td><span class="badge badge-silver">2nd</span></td>
+                            <td>830kg</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Mike Okafor</td>
+                            <td>Oregon Strongman Classic 2025</td>
+                            <td>Open HW</td>
+                            <td><span class="badge badge-gold">1st</span></td>
+                            <td>--</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="membership" id="membership">
+        <div class="container">
+            <div class="membership-header fade-up">
+                <p class="section-label">Membership</p>
+                <h2 class="section-title">Pick Your Path</h2>
+                <p style="color:var(--muted);max-width:500px;margin:12px auto 0;">No contracts. No gimmicks. Cancel anytime. Your first session is always free.</p>
+            </div>
+            <div class="membership-grid">
+                <div class="membership-card fade-up">
+                    <p class="membership-tier">Standard</p>
+                    <h3 class="membership-name">Open Gym</h3>
+                    <div class="membership-price">$89 <span>/ month</span></div>
+                    <p class="membership-period">Billed monthly, no commitment</p>
+                    <div class="membership-features">
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Unlimited open gym access
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            All competition-grade equipment
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Chalk, bands, wraps provided
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Community events access
+                        </div>
+                        <div class="membership-feature disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Coaching & programming
+                        </div>
+                        <div class="membership-feature disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Competition prep & meet support
+                        </div>
+                    </div>
+                    <button class="membership-btn membership-btn-secondary">Get Started</button>
+                </div>
+                <div class="membership-card featured fade-up">
+                    <p class="membership-tier">Premium</p>
+                    <h3 class="membership-name">Competition Track</h3>
+                    <div class="membership-price">$159 <span>/ month</span></div>
+                    <p class="membership-period">Billed monthly, no commitment</p>
+                    <div class="membership-features">
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Everything in Open Gym
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Individualized programming
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Weekly coaching check-ins
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Competition prep & meet-day handling
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Video form review
+                        </div>
+                        <div class="membership-feature">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                            Nutrition & weight cut guidance
+                        </div>
+                    </div>
+                    <button class="membership-btn membership-btn-primary">Join Competition Track</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-header fade-up">
+                <p class="section-label">The Grind</p>
+                <h2 class="section-title">Inside the Iron</h2>
+            </div>
+            <div class="gallery-masonry fade-up">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="Athletes training at Iron and Grit" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=600&q=80" alt="Heavy squat training session" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Deadlift training" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="Group training atmosphere" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=600&q=80" alt="Competition day preparation" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1577221084712-45b0445d2b00?w=600&q=80" alt="Chalk and barbell closeup" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header fade-up">
+                <p class="section-label">Athlete Voices</p>
+                <h2 class="section-title">What Our Lifters Say</h2>
+            </div>
+            <div class="testimonial-spotlight fade-up">
+                <div class="testimonial-slide active">
+                    <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=100&q=80" alt="Jake Morrison" loading="lazy">
+                    <p class="testimonial-text">"I walked in as a guy who benched 225 and thought he was strong. Two years later, I qualified for nationals with a 1,580-pound total. Marcus and the crew here don't let you settle. Period."</p>
+                    <p class="testimonial-name">Jake Morrison</p>
+                    <p class="testimonial-meta">Member for 2 years &bull; 93kg Class</p>
+                    <div class="testimonial-prs">
+                        <span class="testimonial-pr">Squat: <span>545 lbs</span></span>
+                        <span class="testimonial-pr">Bench: <span>365 lbs</span></span>
+                        <span class="testimonial-pr">Deadlift: <span>670 lbs</span></span>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Sarah Chen" loading="lazy">
+                    <p class="testimonial-text">"I came from a CrossFit background and wanted to get serious about powerlifting. The programming here is on another level. I hit a 420kg total at 63kg and won my first state championship within a year."</p>
+                    <p class="testimonial-name">Sarah Chen</p>
+                    <p class="testimonial-meta">Member for 1.5 years &bull; 63kg Class</p>
+                    <div class="testimonial-prs">
+                        <span class="testimonial-pr">Squat: <span>155kg</span></span>
+                        <span class="testimonial-pr">Bench: <span>90kg</span></span>
+                        <span class="testimonial-pr">Deadlift: <span>175kg</span></span>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="Tommy Nguyen" loading="lazy">
+                    <p class="testimonial-text">"The community here pushes you harder than you'd ever push yourself. When you're grinding through a heavy set and the whole gym is behind you, that's when you find out what you're made of. Nowhere else like it."</p>
+                    <p class="testimonial-name">Tommy Nguyen</p>
+                    <p class="testimonial-meta">Member for 3 years &bull; 83kg Class</p>
+                    <div class="testimonial-prs">
+                        <span class="testimonial-pr">Squat: <span>500 lbs</span></span>
+                        <span class="testimonial-pr">Bench: <span>315 lbs</span></span>
+                        <span class="testimonial-pr">Deadlift: <span>585 lbs</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-arrow" id="testimonialPrev" aria-label="Previous testimonial">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                </button>
+                <button class="testimonial-arrow" id="testimonialNext" aria-label="Next testimonial">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION & CTA -->
+    <section class="location" id="contact">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info fade-up">
+                    <p class="section-label">Find Us</p>
+                    <h2>Come Lift With Us</h2>
+                    <div class="location-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.1!2d-122.6835!3d45.5316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMxJzUzLjgiTiAxMjLCsDQxJzAwLjYiVw!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" title="Iron and Grit Strength Studio location map"></iframe>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-detail">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div>
+                                <p class="location-detail-label">Address</p>
+                                <p class="location-detail-value">742 NW Industrial Ave, Portland, OR 97209</p>
+                            </div>
+                        </div>
+                        <div class="location-detail">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <div>
+                                <p class="location-detail-label">Hours</p>
+                                <p class="location-detail-value">Mon-Fri 5:00 AM - 10:00 PM<br>Sat 6:00 AM - 8:00 PM &bull; Sun 7:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="location-detail">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <div>
+                                <p class="location-detail-label">Phone</p>
+                                <p class="location-detail-value">(503) 555-0147</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-form-section fade-up">
+                    <p class="section-label">Get Started</p>
+                    <h2>Your First Session Is Free</h2>
+                    <p class="cta-form-sub">No strings attached. Come in, lift, see if you belong here. We think you do.</p>
+                    <form class="cta-form" id="ctaForm">
+                        <input type="text" name="name" placeholder="Full Name" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                        <input type="tel" name="phone" placeholder="Phone Number">
+                        <select name="goal" required>
+                            <option value="" disabled selected>What's Your Goal?</option>
+                            <option value="competition">Compete in Powerlifting</option>
+                            <option value="strength">Build Serious Strength</option>
+                            <option value="olympic">Olympic Lifting</option>
+                            <option value="strongman">Strongman Training</option>
+                            <option value="general">General Strength & Conditioning</option>
+                        </select>
+                        <button type="submit" class="cta-form-submit">Claim Your Free Session</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a href="#" class="footer-logo">
+                    <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                        <rect x="0" y="11" width="28" height="6" rx="1" fill="#C97B4B"/>
+                        <rect x="3" y="8" width="4" height="12" rx="1" fill="#B8B8BC"/>
+                        <rect x="21" y="8" width="4" height="12" rx="1" fill="#B8B8BC"/>
+                        <rect x="8" y="10" width="3" height="8" rx="0.5" fill="#F2F0ED"/>
+                        <rect x="17" y="10" width="3" height="8" rx="0.5" fill="#F2F0ED"/>
+                    </svg>
+                    Iron & Grit
+                </a>
+                <div class="footer-links">
+                    <a href="#programs">Programs</a>
+                    <a href="#coaches">Coaches</a>
+                    <a href="#results">Results</a>
+                    <a href="#membership">Membership</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 Iron & Grit Strength Studio. All rights reserved. Portland, Oregon.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ========== NAV SCROLL ==========
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ========== MOBILE MENU ==========
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
+            mobileOverlay.classList.toggle('open');
+            document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+        }
+        hamburger.addEventListener('click', toggleMenu);
+        mobileOverlay.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+        // ========== ACCORDION ==========
+        const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+        accordionTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const item = trigger.parentElement;
+                const body = item.querySelector('.accordion-body');
+                const isActive = item.classList.contains('active');
+
+                document.querySelectorAll('.accordion-item').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.accordion-body').style.maxHeight = '0';
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    body.style.maxHeight = body.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // ========== TESTIMONIAL CAROUSEL ==========
+        const slides = document.querySelectorAll('.testimonial-slide');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach(s => s.classList.remove('active'));
+            currentSlide = (index + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        document.getElementById('testimonialPrev').addEventListener('click', () => showSlide(currentSlide - 1));
+        document.getElementById('testimonialNext').addEventListener('click', () => showSlide(currentSlide + 1));
+
+        let autoSlide = setInterval(() => showSlide(currentSlide + 1), 6000);
+        document.querySelectorAll('.testimonial-arrow').forEach(btn => {
+            btn.addEventListener('click', () => {
+                clearInterval(autoSlide);
+                autoSlide = setInterval(() => showSlide(currentSlide + 1), 6000);
+            });
+        });
+
+        // ========== INTERSECTION OBSERVER (FADE IN) ==========
+        const fadeElements = document.querySelectorAll('.fade-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        fadeElements.forEach(el => observer.observe(el));
+
+        // ========== FORM HANDLING ==========
+        document.getElementById('ctaForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('.cta-form-submit');
+            btn.textContent = 'Request Sent!';
+            btn.style.background = 'var(--forest)';
+            setTimeout(() => {
+                btn.textContent = 'Claim Your Free Session';
+                btn.style.background = '';
+                this.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

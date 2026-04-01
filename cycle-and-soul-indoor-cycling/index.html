@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cycle &amp; Soul Indoor Cycling | Ride the Rhythm</title>
+<meta name="description" content="Cycle &amp; Soul is a premium music-driven indoor cycling studio. Immersive light shows, live DJ rides, candlelit sessions. First ride free. Join 800+ riders.">
+<meta name="keywords" content="indoor cycling, spin class, rhythm ride, candlelit cycling, boutique fitness, cycling studio, DJ rides, immersive fitness">
+<meta property="og:title" content="Cycle &amp; Soul Indoor Cycling | Ride the Rhythm">
+<meta property="og:description" content="Premium indoor cycling studio. Music-driven rides, live DJ sets, immersive light shows. First ride free.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1200&q=80">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Cycle & Soul Indoor Cycling",
+  "description": "Premium music-driven indoor cycling studio with immersive light shows, live DJ rides, and candlelit sessions.",
+  "telephone": "(555) 890-1234",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "220 Beat Street",
+    "addressLocality": "Downtown",
+    "addressRegion": "CA",
+    "postalCode": "90210"
+  },
+  "openingHours": ["Mo-Fr 05:30-21:00", "Sa-Su 07:00-18:00"],
+  "priceRange": "$$",
+  "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1200&q=80",
+  "sameAs": [
+    "https://instagram.com/cycleandsoul",
+    "https://open.spotify.com/cycleandsoul",
+    "https://tiktok.com/@cycleandsoul"
+  ]
+}
+</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --deep-violet: #1A0533;
+  --rich-purple: #2D1B4E;
+  --hot-magenta: #FF2D78;
+  --electric-pink: #FF1493;
+  --warm-gold: #FFB347;
+  --bg-black: #0A0A12;
+  --bg-deep: #110B1F;
+  --white: #FFFFFF;
+  --lavender: #C8B8DB;
+  --card-bg: #1E1234;
+  --card-border: rgba(255, 45, 120, 0.3);
+  --glass-bg: rgba(26, 5, 51, 0.6);
+  --glass-border: rgba(255, 45, 120, 0.15);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-black);
+  color: var(--white);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', sans-serif;
+  line-height: 1.2;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ======================== PARTICLES ======================== */
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+.particles span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--hot-magenta);
+  border-radius: 50%;
+  opacity: 0;
+  animation: particleFloat 8s infinite;
+}
+.particles span:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 7s; }
+.particles span:nth-child(2) { left: 25%; animation-delay: 1.5s; animation-duration: 9s; }
+.particles span:nth-child(3) { left: 40%; animation-delay: 3s; animation-duration: 6s; }
+.particles span:nth-child(4) { left: 55%; animation-delay: 0.5s; animation-duration: 10s; }
+.particles span:nth-child(5) { left: 70%; animation-delay: 2s; animation-duration: 8s; }
+.particles span:nth-child(6) { left: 85%; animation-delay: 4s; animation-duration: 7s; }
+.particles span:nth-child(7) { left: 15%; animation-delay: 1s; animation-duration: 11s; width: 3px; height: 3px; }
+.particles span:nth-child(8) { left: 60%; animation-delay: 3.5s; animation-duration: 9s; width: 5px; height: 5px; }
+.particles span:nth-child(9) { left: 90%; animation-delay: 2.5s; animation-duration: 6s; }
+.particles span:nth-child(10) { left: 35%; animation-delay: 5s; animation-duration: 8s; width: 3px; height: 3px; }
+
+@keyframes particleFloat {
+  0% { transform: translateY(100vh) scale(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  50% { opacity: 0.3; }
+  100% { transform: translateY(-20vh) scale(1); opacity: 0; }
+}
+
+/* ======================== NAVBAR ======================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 16px 0;
+  background: rgba(17, 11, 31, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+  transition: background 0.3s;
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.nav-logo {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  color: var(--white);
+}
+.nav-logo .amp {
+  color: var(--hot-magenta);
+  display: inline-block;
+  animation: ampPulse 2s ease-in-out infinite;
+}
+@keyframes ampPulse {
+  0%, 100% { transform: scale(1); text-shadow: 0 0 8px var(--hot-magenta); }
+  50% { transform: scale(1.2); text-shadow: 0 0 20px var(--hot-magenta), 0 0 40px var(--electric-pink); }
+}
+.nav-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.nav-links a {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--lavender);
+  transition: color 0.3s;
+  letter-spacing: 0.5px;
+}
+.nav-links a:hover { color: var(--white); }
+.nav-cta {
+  background: var(--hot-magenta);
+  color: var(--white) !important;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 20px rgba(255, 45, 120, 0.4);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.nav-cta:hover {
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.6), 0 0 60px rgba(255, 45, 120, 0.3);
+  transform: translateY(-1px);
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+}
+.hamburger span {
+  width: 24px;
+  height: 2px;
+  background: var(--white);
+  transition: transform 0.3s, opacity 0.3s;
+}
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 10, 18, 0.97);
+  backdrop-filter: blur(20px);
+  z-index: 999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+.mobile-menu.active { display: flex; }
+.mobile-menu a {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: var(--hot-magenta); }
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* ======================== HERO ======================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1400&q=80') center/cover no-repeat;
+  z-index: 0;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--bg-black) 0%, rgba(10,10,18,0.7) 40%, rgba(26,5,51,0.5) 100%);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 24px;
+}
+
+/* Waveform bars */
+.waveform {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  height: 48px;
+  margin-bottom: 28px;
+}
+.waveform .bar {
+  width: 5px;
+  background: var(--hot-magenta);
+  border-radius: 3px;
+  animation: waveBar 1.2s ease-in-out infinite;
+  box-shadow: 0 0 10px var(--hot-magenta);
+}
+.waveform .bar:nth-child(1) { height: 20px; animation-delay: 0s; }
+.waveform .bar:nth-child(2) { height: 35px; animation-delay: 0.15s; }
+.waveform .bar:nth-child(3) { height: 48px; animation-delay: 0.3s; }
+.waveform .bar:nth-child(4) { height: 35px; animation-delay: 0.45s; }
+.waveform .bar:nth-child(5) { height: 20px; animation-delay: 0.6s; }
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, var(--white) 0%, var(--hot-magenta) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--lavender);
+  margin-bottom: 40px;
+  font-weight: 300;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  background: var(--hot-magenta);
+  color: var(--white);
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 45, 120, 0.4);
+  transition: all 0.3s;
+  text-transform: uppercase;
+}
+.btn-primary:hover {
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.6), 0 0 60px rgba(255, 45, 120, 0.3);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  border: 2px solid rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-outline:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.05);
+}
+.play-icon {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--white);
+  align-items: center;
+  justify-content: center;
+}
+.play-icon::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  border-left: 7px solid var(--deep-violet);
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  margin-left: 2px;
+}
+
+.hero-stats {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  background: rgba(17, 11, 31, 0.6);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--glass-border);
+}
+.hero-stats-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+.stat-item {
+  flex: 1;
+  text-align: center;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+.stat-divider {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(to bottom, transparent, var(--hot-magenta), transparent);
+  box-shadow: 0 0 8px var(--hot-magenta);
+}
+
+/* ======================== FADE IN ======================== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ======================== EXPERIENCE SECTION ======================== */
+.experience {
+  padding: 120px 0;
+  background: var(--bg-deep);
+  position: relative;
+  overflow: hidden;
+}
+.experience::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,45,120,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+.section-heading {
+  text-align: center;
+  margin-bottom: 64px;
+}
+.section-heading h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.section-heading p {
+  color: var(--lavender);
+  font-size: 1.05rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.experience-cards {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+  flex-wrap: wrap;
+}
+.exp-card {
+  flex: 1;
+  min-width: 260px;
+  max-width: 320px;
+  padding: 40px 28px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.5s;
+  text-align: center;
+}
+.exp-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, var(--hot-magenta), var(--warm-gold));
+  z-index: -1;
+  opacity: 0.4;
+  transition: opacity 0.4s;
+}
+.exp-card:hover::before { opacity: 0.8; }
+.exp-card:hover {
+  transform: translateY(-8px) rotate(0deg);
+  box-shadow: 0 20px 60px rgba(255, 45, 120, 0.15);
+}
+.exp-card:nth-child(1) { transform: rotate(-3deg); }
+.exp-card:nth-child(2) { transform: translateY(-16px); z-index: 2; }
+.exp-card:nth-child(3) { transform: rotate(3deg); }
+.exp-card:nth-child(1):hover, .exp-card:nth-child(3):hover { transform: translateY(-8px) rotate(0deg); }
+.exp-card:nth-child(2):hover { transform: translateY(-24px); }
+
+.exp-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  display: block;
+}
+.exp-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.exp-card p {
+  color: var(--lavender);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ======================== RIDE TYPES ======================== */
+.ride-types {
+  padding: 120px 0;
+  background: var(--bg-black);
+}
+.rides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+.ride-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.ride-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.3), 0 20px 40px rgba(0,0,0,0.4);
+}
+.ride-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+.ride-card:hover img { transform: scale(1.05); }
+.ride-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(255, 45, 120, 0.7) 0%, rgba(26,5,51,0.3) 40%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+}
+.ride-card-overlay h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.ride-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.85);
+}
+.difficulty-dots {
+  display: flex;
+  gap: 4px;
+}
+.difficulty-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+}
+.difficulty-dots span.filled { background: var(--warm-gold); }
+.ride-tagline {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.8);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .rides-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .rides-grid { grid-template-columns: 1fr; }
+}
+
+/* ======================== SCHEDULE ======================== */
+.schedule {
+  padding: 120px 0;
+  background: var(--bg-deep);
+}
+.day-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+.day-tab {
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  background: transparent;
+  color: var(--lavender);
+  border: 1px solid rgba(255,255,255,0.1);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.day-tab:hover { border-color: var(--hot-magenta); color: var(--white); }
+.day-tab.active {
+  background: var(--hot-magenta);
+  color: var(--white);
+  border-color: var(--hot-magenta);
+  box-shadow: 0 0 20px rgba(255, 45, 120, 0.4);
+}
+.schedule-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.schedule-day { display: none; }
+.schedule-day.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.slot-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 20px;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.slot-card:hover {
+  border-color: var(--hot-magenta);
+  transform: translateY(-2px);
+}
+.slot-time {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--hot-magenta);
+  margin-bottom: 4px;
+}
+.slot-ride {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+.slot-instructor {
+  color: var(--lavender);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+.slot-spots {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.slot-spots.available { background: rgba(255, 45, 120, 0.15); color: var(--hot-magenta); }
+.slot-spots.low { background: rgba(255, 179, 71, 0.15); color: var(--warm-gold); }
+.slot-spots.full { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.4); }
+
+/* ======================== INSTRUCTORS ======================== */
+.instructors {
+  padding: 120px 0;
+  background: var(--bg-black);
+  overflow: hidden;
+}
+.instructor-scroll {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  padding: 40px 24px 20px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.instructor-scroll::-webkit-scrollbar { display: none; }
+.instructor-card {
+  flex: 0 0 220px;
+  text-align: center;
+  scroll-snap-align: center;
+}
+.instructor-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  border: 3px solid var(--hot-magenta);
+  box-shadow: 0 0 20px rgba(255, 45, 120, 0.3);
+  transition: box-shadow 0.4s;
+}
+.instructor-card:hover .instructor-photo {
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.5), 0 0 60px rgba(255, 45, 120, 0.2);
+}
+.instructor-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.instructor-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.instructor-vibe {
+  color: var(--hot-magenta);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.instructor-waveform {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 16px;
+  height: 16px;
+  align-items: flex-end;
+}
+.instructor-waveform span {
+  width: 3px;
+  border-radius: 2px;
+  background: var(--hot-magenta);
+  opacity: 0.5;
+}
+.instructor-waveform span:nth-child(1) { height: 6px; }
+.instructor-waveform span:nth-child(2) { height: 12px; }
+.instructor-waveform span:nth-child(3) { height: 16px; }
+.instructor-waveform span:nth-child(4) { height: 10px; }
+.instructor-waveform span:nth-child(5) { height: 8px; }
+.instructor-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--lavender);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+.instructor-link:hover { color: var(--hot-magenta); }
+
+/* ======================== MEMBERSHIP ======================== */
+.membership {
+  padding: 120px 0;
+  background: linear-gradient(135deg, var(--bg-deep) 0%, var(--deep-violet) 50%, var(--bg-deep) 100%);
+  position: relative;
+}
+.membership::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(255,45,120,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.pricing-card {
+  background: rgba(30, 18, 52, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 20px;
+  padding: 40px 28px;
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+  position: relative;
+}
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+.pricing-card.featured {
+  border-color: var(--hot-magenta);
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.2);
+  transform: scale(1.05);
+}
+.pricing-card.featured:hover {
+  transform: scale(1.05) translateY(-6px);
+  box-shadow: 0 0 40px rgba(255, 45, 120, 0.3), 0 20px 40px rgba(0,0,0,0.3);
+}
+.best-value {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--warm-gold);
+  color: var(--deep-violet);
+  padding: 4px 20px;
+  border-radius: 50px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.pricing-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: var(--lavender);
+}
+.pricing-card .price {
+  font-family: 'Sora', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.pricing-card .price-sub {
+  color: var(--lavender);
+  font-size: 0.85rem;
+  margin-bottom: 28px;
+}
+.pricing-features {
+  text-align: left;
+  margin-bottom: 32px;
+}
+.pricing-features li {
+  padding: 8px 0;
+  font-size: 0.9rem;
+  color: var(--lavender);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pricing-features li::before {
+  content: '✓';
+  color: var(--hot-magenta);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.pricing-card .btn-primary { width: 100%; }
+.pricing-card .btn-outline-sm {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: var(--white);
+  padding: 12px;
+  border-radius: 50px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.pricing-card .btn-outline-sm:hover {
+  border-color: var(--hot-magenta);
+  color: var(--hot-magenta);
+}
+.corporate-link {
+  text-align: center;
+  margin-top: 32px;
+  position: relative;
+  z-index: 1;
+}
+.corporate-link a {
+  color: var(--lavender);
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(200,184,219,0.3);
+  transition: color 0.3s, border-color 0.3s;
+}
+.corporate-link a:hover { color: var(--hot-magenta); border-color: var(--hot-magenta); }
+
+@media (max-width: 768px) {
+  .pricing-cards { grid-template-columns: 1fr; max-width: 400px; }
+  .pricing-card.featured { transform: scale(1); }
+  .pricing-card.featured:hover { transform: translateY(-6px); }
+}
+
+/* ======================== TESTIMONIALS ======================== */
+.testimonials {
+  padding: 120px 0;
+  background: var(--bg-black);
+  overflow: hidden;
+}
+.testimonial-carousel {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+.testimonial-slide {
+  display: none;
+  text-align: center;
+  padding: 0 24px;
+  animation: fadeSlide 0.6s ease-out;
+}
+.testimonial-slide.active { display: block; }
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.quote-mark {
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--hot-magenta);
+  font-family: 'Sora', sans-serif;
+  margin-bottom: -20px;
+  opacity: 0.7;
+}
+.testimonial-text {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.8;
+  margin-bottom: 32px;
+  color: rgba(255,255,255,0.9);
+}
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--rich-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--hot-magenta);
+}
+.testimonial-info strong {
+  display: block;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.95rem;
+}
+.testimonial-info span {
+  color: var(--hot-magenta);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+  border: none;
+}
+.carousel-dot.active {
+  background: var(--hot-magenta);
+  transform: scale(1.2);
+  box-shadow: 0 0 10px var(--hot-magenta);
+}
+
+/* ======================== GALLERY ======================== */
+.gallery {
+  padding: 120px 0 80px;
+  background: var(--bg-deep);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 250px 250px;
+  gap: 12px;
+  margin-top: 48px;
+}
+.gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+.gallery-item:hover img { transform: scale(1.05); }
+.gallery-item:first-child { grid-row: 1 / 3; }
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+  .gallery-item:first-child { grid-row: auto; }
+  .gallery-item { aspect-ratio: 4/3; }
+}
+
+/* ======================== BOOKING CTA ======================== */
+.booking-cta {
+  padding: 100px 0;
+  background: linear-gradient(135deg, var(--hot-magenta) 0%, var(--rich-purple) 50%, var(--deep-violet) 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.booking-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+.booking-cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+.booking-cta p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+.booking-form {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  max-width: 520px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.booking-form input {
+  flex: 1;
+  min-width: 200px;
+  padding: 14px 24px;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+.booking-form input::placeholder { color: rgba(255,255,255,0.5); }
+.booking-form input:focus { border-color: var(--white); }
+.booking-form button {
+  padding: 14px 32px;
+  border-radius: 50px;
+  border: none;
+  background: var(--white);
+  color: var(--deep-violet);
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.booking-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+.booking-note {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.6);
+  position: relative;
+  z-index: 1;
+}
+
+/* ======================== LOCATION ======================== */
+.location {
+  padding: 120px 0;
+  background: var(--bg-black);
+}
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.location-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 36px;
+}
+.location-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+  color: var(--hot-magenta);
+}
+.location-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: var(--lavender);
+  font-size: 0.95rem;
+  align-items: flex-start;
+}
+.location-icon {
+  flex-shrink: 0;
+  width: 24px;
+  text-align: center;
+  color: var(--hot-magenta);
+}
+
+@media (max-width: 768px) {
+  .location-grid { grid-template-columns: 1fr; }
+}
+
+/* ======================== FOOTER ======================== */
+.footer {
+  padding: 60px 0 30px;
+  background: var(--deep-violet);
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.footer-brand .nav-logo { font-size: 1.3rem; margin-bottom: 12px; }
+.footer-waveform {
+  display: flex;
+  gap: 3px;
+  height: 20px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.footer-waveform span {
+  width: 3px;
+  border-radius: 2px;
+  background: var(--hot-magenta);
+  opacity: 0.4;
+}
+.footer-waveform span:nth-child(1) { height: 8px; }
+.footer-waveform span:nth-child(2) { height: 14px; }
+.footer-waveform span:nth-child(3) { height: 20px; }
+.footer-waveform span:nth-child(4) { height: 12px; }
+.footer-waveform span:nth-child(5) { height: 6px; }
+.footer-waveform span:nth-child(6) { height: 16px; }
+.footer-waveform span:nth-child(7) { height: 10px; }
+.footer-links {
+  display: flex;
+  gap: 32px;
+}
+.footer-links a {
+  color: var(--lavender);
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: var(--hot-magenta); }
+.footer-social {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--lavender);
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.footer-social a:hover {
+  border-color: var(--hot-magenta);
+  color: var(--hot-magenta);
+  box-shadow: 0 0 12px rgba(255, 45, 120, 0.3);
+}
+.spotify-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--lavender);
+  font-size: 0.85rem;
+  transition: color 0.3s;
+}
+.spotify-link:hover { color: #1DB954; }
+.footer-bottom {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  color: rgba(255,255,255,0.3);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .footer-inner { flex-direction: column; align-items: center; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
+  .footer-social { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">CYCLE <span class="amp">&amp;</span> SOUL</a>
+    <div class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#rides">Rides</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#instructors">Instructors</a>
+      <a href="#membership">Membership</a>
+      <a href="#book" class="nav-cta">First Ride Free</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#rides" onclick="closeMobile()">Rides</a>
+  <a href="#schedule" onclick="closeMobile()">Schedule</a>
+  <a href="#instructors" onclick="closeMobile()">Instructors</a>
+  <a href="#membership" onclick="closeMobile()">Membership</a>
+  <a href="#book" onclick="closeMobile()" style="color: var(--hot-magenta);">First Ride Free</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="particles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-content fade-in">
+    <div class="waveform">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    <h1>Ride the Rhythm</h1>
+    <p>Where music meets movement in an immersive cycling experience that ignites your senses and transforms your energy.</p>
+    <div class="hero-buttons">
+      <a href="#book" class="btn-primary">Book Your First Ride</a>
+      <a href="#experience" class="btn-outline">
+        <span class="play-icon"></span>
+        Watch the Experience
+      </a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stats-inner">
+      <div class="stat-item">40+ Rides/Week</div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">800+ Riders</div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">3 Studio Rooms</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>More Than a Workout</h2>
+      <p>Step inside and feel the bass drop, the lights shift, and the energy rise. This is fitness reimagined.</p>
+    </div>
+    <div class="experience-cards">
+      <div class="exp-card fade-in">
+        <span class="exp-icon">&#9835;</span>
+        <h3>The Music</h3>
+        <p>Every ride is a journey through sound. Curated playlists, live DJ sets, and beats that sync perfectly with every pedal stroke. From deep house to hip-hop anthems.</p>
+      </div>
+      <div class="exp-card fade-in">
+        <span class="exp-icon">&#10024;</span>
+        <h3>The Lights</h3>
+        <p>Immersive light shows that pulse with the beat. Candlelit rides that glow in amber warmth. Laser shows that turn the studio into a concert venue.</p>
+      </div>
+      <div class="exp-card fade-in">
+        <span class="exp-icon">&#9889;</span>
+        <h3>The Energy</h3>
+        <p>Forty bikes moving as one. The collective energy of a room full of riders pushing limits together. This is where strangers become a community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIDE TYPES -->
+<section class="ride-types" id="rides">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Find Your Ride</h2>
+      <p>Six signature ride formats. One unforgettable experience every time.</p>
+    </div>
+    <div class="rides-grid">
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?w=600&q=80" alt="Rhythm Ride - music-synced indoor cycling" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>Rhythm Ride</h3>
+          <div class="ride-meta">
+            <span>45 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="ride-tagline">Move to the beat, ride to the rhythm</span>
+        </div>
+      </div>
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=600&q=80" alt="Power Ride - resistance focused cycling" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>Power Ride</h3>
+          <div class="ride-meta">
+            <span>50 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span>
+            </div>
+          </div>
+          <span class="ride-tagline">Heavy resistance, maximum burn</span>
+        </div>
+      </div>
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=600&q=80" alt="Candlelit Ride - zen cycling in dim ambient light" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>Candlelit Ride</h3>
+          <div class="ride-meta">
+            <span>45 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="ride-tagline">Low light, deep vibes, soulful movement</span>
+        </div>
+      </div>
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="DJ Live Ride - live DJ sets on bikes" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>DJ Live Ride</h3>
+          <div class="ride-meta">
+            <span>60 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span>
+            </div>
+          </div>
+          <span class="ride-tagline">Live DJ, real-time energy, electric atmosphere</span>
+        </div>
+      </div>
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="Endurance Ride - long form cycling session" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>Endurance Ride</h3>
+          <div class="ride-meta">
+            <span>75 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+            </div>
+          </div>
+          <span class="ride-tagline">The long game. Build stamina. Go further.</span>
+        </div>
+      </div>
+      <div class="ride-card fade-in">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Intro Ride - beginner-friendly cycling class" loading="lazy">
+        <div class="ride-card-overlay">
+          <h3>Intro Ride</h3>
+          <div class="ride-meta">
+            <span>30 min</span>
+            <div class="difficulty-dots">
+              <span class="filled"></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="ride-tagline">First time? Start here. We've got you.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="schedule" id="schedule">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>This Week's Lineup</h2>
+      <p>Find your perfect ride time. New sessions drop every Sunday.</p>
+    </div>
+    <div class="day-tabs fade-in" id="dayTabs">
+      <button class="day-tab active" data-day="mon">Mon</button>
+      <button class="day-tab" data-day="tue">Tue</button>
+      <button class="day-tab" data-day="wed">Wed</button>
+      <button class="day-tab" data-day="thu">Thu</button>
+      <button class="day-tab" data-day="fri">Fri</button>
+      <button class="day-tab" data-day="sat">Sat</button>
+      <button class="day-tab" data-day="sun">Sun</button>
+    </div>
+    <div id="scheduleContent">
+      <!-- Monday -->
+      <div class="schedule-day active" data-day="mon">
+        <div class="slot-card">
+          <div class="slot-time">6:00 AM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots available">8 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 AM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots low">3 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">14 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">5:30 PM</div>
+          <div class="slot-ride">DJ Live Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots full">Waitlist</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 PM</div>
+          <div class="slot-ride">Candlelit Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots available">10 spots left</span>
+        </div>
+      </div>
+      <!-- Tuesday -->
+      <div class="schedule-day" data-day="tue">
+        <div class="slot-card">
+          <div class="slot-time">6:00 AM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">12 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">9:00 AM</div>
+          <div class="slot-ride">Intro Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">18 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots low">4 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">5:30 PM</div>
+          <div class="slot-ride">Endurance Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">9 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:30 PM</div>
+          <div class="slot-ride">Candlelit Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots low">2 spots left</span>
+        </div>
+      </div>
+      <!-- Wednesday -->
+      <div class="schedule-day" data-day="wed">
+        <div class="slot-card">
+          <div class="slot-time">6:00 AM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots available">11 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 AM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots low">2 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Intro Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">20 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">6:00 PM</div>
+          <div class="slot-ride">DJ Live Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots full">Waitlist</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:30 PM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots available">7 spots left</span>
+        </div>
+      </div>
+      <!-- Thursday -->
+      <div class="schedule-day" data-day="thu">
+        <div class="slot-card">
+          <div class="slot-time">6:00 AM</div>
+          <div class="slot-ride">Endurance Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">15 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">9:00 AM</div>
+          <div class="slot-ride">Candlelit Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">10 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots low">3 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">5:30 PM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots full">Waitlist</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 PM</div>
+          <div class="slot-ride">DJ Live Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots low">1 spot left</span>
+        </div>
+      </div>
+      <!-- Friday -->
+      <div class="schedule-day" data-day="fri">
+        <div class="slot-card">
+          <div class="slot-time">6:00 AM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots available">13 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 AM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">6 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Intro Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">22 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">5:30 PM</div>
+          <div class="slot-ride">DJ Live Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots full">Waitlist</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">7:00 PM</div>
+          <div class="slot-ride">Endurance Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots low">4 spots left</span>
+        </div>
+      </div>
+      <!-- Saturday -->
+      <div class="schedule-day" data-day="sat">
+        <div class="slot-card">
+          <div class="slot-time">8:00 AM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots low">2 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">9:30 AM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">8 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">11:00 AM</div>
+          <div class="slot-ride">DJ Live Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots full">Waitlist</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">1:00 PM</div>
+          <div class="slot-ride">Intro Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">16 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">4:00 PM</div>
+          <div class="slot-ride">Candlelit Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots available">11 spots left</span>
+        </div>
+      </div>
+      <!-- Sunday -->
+      <div class="schedule-day" data-day="sun">
+        <div class="slot-card">
+          <div class="slot-time">9:00 AM</div>
+          <div class="slot-ride">Candlelit Ride</div>
+          <div class="slot-instructor">with Sofia Reyes</div>
+          <span class="slot-spots available">14 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">10:30 AM</div>
+          <div class="slot-ride">Rhythm Ride</div>
+          <div class="slot-instructor">with Jada Rivera</div>
+          <span class="slot-spots low">3 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">12:00 PM</div>
+          <div class="slot-ride">Intro Ride</div>
+          <div class="slot-instructor">with DJ Kai</div>
+          <span class="slot-spots available">19 spots left</span>
+        </div>
+        <div class="slot-card">
+          <div class="slot-time">2:00 PM</div>
+          <div class="slot-ride">Power Ride</div>
+          <div class="slot-instructor">with Marcus Chen</div>
+          <span class="slot-spots available">10 spots left</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTORS -->
+<section class="instructors" id="instructors">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Your Guides</h2>
+      <p>Four incredible instructors. Four unique vibes. One shared mission: to move you.</p>
+    </div>
+    <div class="instructor-scroll fade-in">
+      <div class="instructor-card">
+        <div class="instructor-photo">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Jada Rivera - indoor cycling instructor" loading="lazy">
+        </div>
+        <h3>Jada Rivera</h3>
+        <div class="instructor-vibe">Vibe: Hip-Hop &amp; R&amp;B</div>
+        <div class="instructor-waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="#schedule" class="instructor-link">View Schedule</a>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-photo">
+          <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=400&q=80" alt="Marcus Chen - indoor cycling instructor" loading="lazy">
+        </div>
+        <h3>Marcus Chen</h3>
+        <div class="instructor-vibe">Vibe: House &amp; Techno</div>
+        <div class="instructor-waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="#schedule" class="instructor-link">View Schedule</a>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-photo">
+          <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=400&q=80" alt="DJ Kai - indoor cycling instructor and DJ" loading="lazy">
+        </div>
+        <h3>DJ Kai</h3>
+        <div class="instructor-vibe">Vibe: Electronic &amp; Dance</div>
+        <div class="instructor-waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="#schedule" class="instructor-link">View Schedule</a>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-photo">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80" alt="Sofia Reyes - indoor cycling instructor" loading="lazy">
+        </div>
+        <h3>Sofia Reyes</h3>
+        <div class="instructor-vibe">Vibe: Pop Anthems &amp; Indie</div>
+        <div class="instructor-waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="#schedule" class="instructor-link">View Schedule</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section class="membership" id="membership">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Choose Your Vibe</h2>
+      <p>Flexible pricing that fits your rhythm. No long-term contracts.</p>
+    </div>
+    <div class="pricing-cards fade-in">
+      <div class="pricing-card">
+        <h3>Single Ride</h3>
+        <div class="price">$30</div>
+        <div class="price-sub">per ride</div>
+        <ul class="pricing-features">
+          <li>Access to any ride type</li>
+          <li>Complimentary cycling shoes</li>
+          <li>Post-ride cold towel</li>
+          <li>Locker room access</li>
+        </ul>
+        <button class="btn-outline-sm">Book a Ride</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="best-value">Best Value</div>
+        <h3>Unlimited Monthly</h3>
+        <div class="price">$189</div>
+        <div class="price-sub">per month</div>
+        <ul class="pricing-features">
+          <li>Unlimited rides all month</li>
+          <li>Priority booking (48h early)</li>
+          <li>Guest passes (2/month)</li>
+          <li>Exclusive member events</li>
+          <li>Complimentary shoe rental</li>
+          <li>Recovery lounge access</li>
+        </ul>
+        <button class="btn-primary">Start Riding Unlimited</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Ride Pack</h3>
+        <div class="price">$250</div>
+        <div class="price-sub">10 rides &middot; $25/ride</div>
+        <ul class="pricing-features">
+          <li>10 rides, use anytime</li>
+          <li>Valid for 3 months</li>
+          <li>Complimentary cycling shoes</li>
+          <li>Locker room access</li>
+          <li>1 guest pass included</li>
+        </ul>
+        <button class="btn-outline-sm">Get Your Pack</button>
+      </div>
+    </div>
+    <div class="corporate-link fade-in">
+      <a href="#">Corporate &amp; group rates available &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Rider Stories</h2>
+    </div>
+    <div class="testimonial-carousel fade-in" id="testimonialCarousel">
+      <div class="testimonial-slide active">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">I walked in for a workout and found a whole new way of living. The music, the energy, the community. Cycle &amp; Soul changed everything for me. I'm a different person on the bike.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">KM</div>
+          <div class="testimonial-info">
+            <strong>Kiera Martinez</strong>
+            <span>200+ rides</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">The DJ Live Rides are genuinely the best hour of my week. It's like a festival and a workout had a baby. I've never been more consistent with fitness in my life.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">TR</div>
+          <div class="testimonial-info">
+            <strong>Tyler Rhodes</strong>
+            <span>150+ rides</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">I was terrified to try a cycling class. The Intro Ride made me feel so welcome. Three months later, I'm doing Endurance Rides and loving every single second of it.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AD</div>
+          <div class="testimonial-info">
+            <strong>Amara Douglas</strong>
+            <span>85+ rides</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">The candlelit rides are pure therapy. Dim lights, incredible music, and 45 minutes where the outside world completely disappears. It's my meditation on wheels.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">JW</div>
+          <div class="testimonial-info">
+            <strong>Jordan Walsh</strong>
+            <span>320+ rides</span>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots">
+        <button class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="carousel-dot" data-slide="3" aria-label="Slide 4"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Inside the Studio</h2>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=80" alt="Cycle and Soul studio interior with bikes in rows" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Modern gym facility locker room and amenities" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?w=600&q=80" alt="Group indoor cycling class in motion" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1519505907962-0a6cb0167c73?w=600&q=80" alt="Premium cycling studio atmosphere with mood lighting" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section class="booking-cta" id="book">
+  <div class="container">
+    <h2>Your First Ride Is on Us</h2>
+    <p>No commitment. No strings. Just 45 minutes that might change how you feel about fitness forever.</p>
+    <form class="booking-form" onsubmit="event.preventDefault(); alert('Thank you! Check your email to confirm your free ride.');">
+      <input type="email" placeholder="Enter your email" required aria-label="Email address">
+      <button type="submit">Reserve My Spot</button>
+    </form>
+    <div class="booking-note">First ride is always free. No strings attached.</div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <h2>Find Us</h2>
+    </div>
+    <div class="location-grid fade-in">
+      <div class="location-card">
+        <h3>Studio Info</h3>
+        <div class="location-item">
+          <span class="location-icon">&#9679;</span>
+          <div>220 Beat Street, Downtown<br>Los Angeles, CA 90210</div>
+        </div>
+        <div class="location-item">
+          <span class="location-icon">&#9742;</span>
+          <div>(555) 890-1234</div>
+        </div>
+        <div class="location-item">
+          <span class="location-icon">&#9993;</span>
+          <div>hello@cycleandsoul.com</div>
+        </div>
+        <div class="location-item">
+          <span class="location-icon">&#9201;</span>
+          <div>Mon - Fri: 5:30 AM - 9:00 PM<br>Sat - Sun: 7:00 AM - 6:00 PM</div>
+        </div>
+      </div>
+      <div class="location-card">
+        <h3>Getting Here</h3>
+        <div class="location-item">
+          <span class="location-icon">&#9733;</span>
+          <div><strong>Parking:</strong> Free 2-hour garage parking at Beat Street Deck (entrance on 3rd Ave). Street parking also available.</div>
+        </div>
+        <div class="location-item">
+          <span class="location-icon">&#9733;</span>
+          <div><strong>Metro:</strong> 5-minute walk from Downtown Station (Purple Line). Take Exit B toward Beat Street.</div>
+        </div>
+        <div class="location-item">
+          <span class="location-icon">&#9733;</span>
+          <div><strong>Rideshare:</strong> Drop-off zone directly in front of the studio. Look for the magenta neon sign.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">CYCLE <span class="amp">&amp;</span> SOUL</div>
+        <div class="footer-waveform">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="https://open.spotify.com" class="spotify-link" target="_blank" rel="noopener">
+          &#9835; Join our playlist on Spotify
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="#rides">Rides</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#membership">Pricing</a>
+        <a href="#">Careers</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+        <a href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Spotify">SP</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Cycle &amp; Soul Indoor Cycling. All rights reserved. Ride responsibly.
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('active');
+  document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+});
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// Schedule tabs
+const dayTabs = document.querySelectorAll('.day-tab');
+const scheduleDays = document.querySelectorAll('.schedule-day');
+dayTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    dayTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const day = tab.getAttribute('data-day');
+    scheduleDays.forEach(d => {
+      d.classList.toggle('active', d.getAttribute('data-day') === day);
+    });
+  });
+});
+
+// Testimonial carousel
+const slides = document.querySelectorAll('.testimonial-slide');
+const dots = document.querySelectorAll('.carousel-dot');
+let currentSlide = 0;
+let autoSlide;
+
+function goToSlide(index) {
+  slides.forEach(s => s.classList.remove('active'));
+  dots.forEach(d => d.classList.remove('active'));
+  currentSlide = index;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+dots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    goToSlide(parseInt(dot.getAttribute('data-slide')));
+    resetAutoSlide();
+  });
+});
+
+function nextSlide() {
+  goToSlide((currentSlide + 1) % slides.length);
+}
+
+function resetAutoSlide() {
+  clearInterval(autoSlide);
+  autoSlide = setInterval(nextSlide, 5000);
+}
+autoSlide = setInterval(nextSlide, 5000);
+
+// Intersection Observer for fade-in
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Navbar scroll effect
+window.addEventListener('scroll', () => {
+  const navbar = document.getElementById('navbar');
+  if (window.scrollY > 50) {
+    navbar.style.background = 'rgba(17, 11, 31, 0.95)';
+  } else {
+    navbar.style.background = 'rgba(17, 11, 31, 0.7)';
+  }
+});
+</script>
+</body>
+</html>

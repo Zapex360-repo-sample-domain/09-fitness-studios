@@ -1,0 +1,2179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIIT Factory | 45-Minute High-Intensity Workouts That Deliver Results</title>
+  <meta name="description" content="HIIT Factory delivers science-backed 45-minute high-intensity interval training sessions. Burn 750+ calories, build lean muscle, and see real results. Book your free class today." />
+  <meta name="keywords" content="HIIT Factory, HIIT classes, high-intensity interval training, group fitness, calorie burn, fat loss, metabolism boost" />
+  <meta property="og:title" content="HIIT Factory | Burn. Build. Repeat." />
+  <meta property="og:description" content="45-minute HIIT sessions that torch calories and build lean muscle. Your first class is free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1400&q=80" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "HIIT Factory",
+    "description": "Science-backed high-intensity interval training studio offering 45-minute group classes, expert coaching, and proven results.",
+    "telephone": "(555) 440-1945",
+    "url": "https://hiitfactory.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "229 Forge Avenue",
+      "addressLocality": "Brooklyn",
+      "addressRegion": "NY",
+      "postalCode": "11201"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "40.6892",
+      "longitude": "-73.9857"
+    },
+    "openingHours": ["Mo-Fr 05:30-21:00", "Sa 07:00-14:00", "Su 08:00-13:00"],
+    "priceRange": "$$",
+    "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1400&q=80",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "847"
+    }
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --lime: #CCFF00;
+      --lime-bright: #D4FF00;
+      --navy: #0A0E1A;
+      --slate: #12161F;
+      --coral: #FF4757;
+      --bg: #08080A;
+      --charcoal: #161920;
+      --white: #FFFFFF;
+      --muted: #7A7D85;
+      --card: #1A1E28;
+      --card-border: rgba(204, 255, 0, 0.15);
+      --glow: 0 0 20px rgba(204, 255, 0, 0.3);
+      --glow-strong: 0 0 40px rgba(204, 255, 0, 0.4);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ========== GEOMETRIC GRID BACKGROUND ========== */
+    .geo-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(204, 255, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(204, 255, 0, 0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ========== ANIMATIONS ========== */
+    @keyframes glowPulse {
+      0%, 100% { box-shadow: 0 0 15px rgba(204, 255, 0, 0.3); }
+      50% { box-shadow: 0 0 30px rgba(204, 255, 0, 0.5); }
+    }
+
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-60px) skewX(-2deg); }
+      to { opacity: 1; transform: translateX(0) skewX(0); }
+    }
+
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(60px) skewX(2deg); }
+      to { opacity: 1; transform: translateX(0) skewX(0); }
+    }
+
+    @keyframes slideInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes countUp {
+      from { opacity: 0; transform: scale(0.5); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(50px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* ========== NAV ========== */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 14px 0;
+      background: rgba(8, 8, 10, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent;
+      transition: background 0.3s, border-color 0.3s, padding 0.3s;
+    }
+    .nav.scrolled {
+      background: rgba(10, 14, 26, 0.97);
+      border-bottom: 1px solid rgba(204, 255, 0, 0.1);
+      padding: 10px 0;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--white);
+      letter-spacing: -0.5px;
+    }
+    .nav-logo svg {
+      width: 28px;
+      height: 28px;
+    }
+    .nav-logo span {
+      color: var(--lime);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.25s;
+      letter-spacing: 0.3px;
+    }
+    .nav-links a:hover { color: var(--lime); }
+    .nav-cta {
+      background: var(--lime) !important;
+      color: var(--navy) !important;
+      padding: 10px 22px !important;
+      border-radius: 4px;
+      font-weight: 700 !important;
+      font-size: 0.82rem !important;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      animation: glowPulse 2.5s ease-in-out infinite;
+      transition: transform 0.2s !important;
+    }
+    .nav-cta:hover { transform: scale(1.05); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 6px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--lime);
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: rgba(10, 14, 26, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      padding: 100px 30px 40px;
+      flex-direction: column;
+      gap: 0;
+      overflow-y: auto;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      padding: 16px 0;
+      color: var(--white);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--lime); }
+    .mobile-menu .mobile-cta {
+      margin-top: 30px;
+      display: inline-block;
+      background: var(--lime);
+      color: var(--navy);
+      padding: 16px 32px;
+      border-radius: 4px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+    .hero .geo-grid { z-index: 1; }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+      align-items: center;
+      min-height: calc(100vh - 80px);
+    }
+
+    .hero-left {
+      padding-right: 40px;
+      transform: skewX(-2deg);
+    }
+    .hero-left > * { transform: skewX(2deg); }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(204, 255, 0, 0.1);
+      border: 1px solid rgba(204, 255, 0, 0.25);
+      color: var(--lime);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+
+    .hero-heading {
+      font-size: clamp(3.2rem, 7vw, 6rem);
+      color: var(--lime);
+      letter-spacing: -2px;
+      line-height: 0.95;
+      margin-bottom: 24px;
+    }
+    .hero-heading .accent {
+      display: block;
+      color: var(--white);
+      font-size: 0.4em;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 440px;
+      margin-bottom: 36px;
+      line-height: 1.7;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--lime);
+      color: var(--navy);
+      padding: 15px 32px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--glow-strong);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--lime);
+      padding: 15px 32px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border: 2px solid var(--lime);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, transform 0.2s;
+    }
+    .btn-outline:hover {
+      background: var(--lime);
+      color: var(--navy);
+      transform: translateY(-2px);
+    }
+
+    .hero-right {
+      position: relative;
+      height: 100%;
+      min-height: 500px;
+    }
+    .hero-right img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+    }
+    .hero-right::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(8,8,10,0.6) 0%, transparent 60%);
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+      z-index: 1;
+    }
+
+    /* Hero stats bar */
+    .hero-stats {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 10;
+      background: rgba(26, 30, 40, 0.9);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(204, 255, 0, 0.15);
+    }
+    .hero-stats-inner {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .stat-item {
+      padding: 24px 20px;
+      text-align: center;
+      border-right: 1px solid rgba(255,255,255,0.06);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--lime);
+    }
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-top: 4px;
+    }
+
+    /* ========== COUNTDOWN TICKER ========== */
+    .ticker {
+      background: var(--lime);
+      color: var(--navy);
+      padding: 16px 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .ticker-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .ticker-label {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .ticker-clock {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .ticker-digit {
+      background: var(--navy);
+      color: var(--lime);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      padding: 6px 10px;
+      border-radius: 4px;
+      min-width: 40px;
+      text-align: center;
+    }
+    .ticker-sep {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      animation: blink 1s infinite;
+    }
+    .ticker-class {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .ticker-spots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .ticker-spots .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--coral);
+      display: inline-block;
+    }
+
+    /* ========== WHAT IS HIIT ========== */
+    .hiit-section {
+      padding: 100px 0;
+      position: relative;
+    }
+    .hiit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hiit-image {
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+    }
+    .hiit-image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+    }
+    .hiit-image::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 40%;
+      background: linear-gradient(transparent, rgba(8,8,10,0.5));
+    }
+
+    .hiit-content .section-tag {
+      display: inline-block;
+      color: var(--lime);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .hiit-content h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+    .hiit-content p {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .benefit-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 20px;
+      transition: border-color 0.3s, transform 0.2s;
+    }
+    .benefit-card:hover {
+      border-color: var(--lime);
+      transform: translateY(-3px);
+    }
+    .benefit-icon {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+    .benefit-card h4 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+      color: var(--lime);
+    }
+    .benefit-card p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    /* ========== CLASS TYPES SLIDER ========== */
+    .classes-section {
+      padding: 100px 0;
+      background: var(--charcoal);
+      position: relative;
+      overflow: hidden;
+    }
+    .classes-section .geo-grid { opacity: 0.4; }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+      position: relative;
+      z-index: 2;
+    }
+    .section-header .section-tag {
+      display: inline-block;
+      color: var(--lime);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .section-header h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: -1px;
+    }
+
+    .slider-wrapper {
+      position: relative;
+      z-index: 2;
+    }
+    .slider-controls {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 24px;
+      padding: 0 20px;
+    }
+    .slider-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 4px;
+      border: 2px solid var(--lime);
+      background: transparent;
+      color: var(--lime);
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, color 0.2s;
+    }
+    .slider-btn:hover {
+      background: var(--lime);
+      color: var(--navy);
+    }
+
+    .slider-track {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 0 20px 20px;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .slider-track::-webkit-scrollbar { display: none; }
+
+    .class-card {
+      flex: 0 0 300px;
+      background: var(--card);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.04);
+      border-top: 3px solid var(--lime);
+      scroll-snap-align: start;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .class-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+    .class-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .class-card-body {
+      padding: 24px;
+    }
+    .class-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .class-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .class-duration {
+      font-size: 0.8rem;
+      color: var(--lime);
+      font-weight: 600;
+    }
+    .intensity-dots {
+      display: flex;
+      gap: 4px;
+    }
+    .intensity-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+    }
+    .intensity-dots span.filled {
+      background: var(--lime);
+    }
+    .class-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .class-card .book-link {
+      color: var(--lime);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s;
+    }
+    .class-card .book-link:hover { gap: 12px; }
+
+    /* ========== SCHEDULE ========== */
+    .schedule-section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .schedule-day {
+      background: var(--card);
+      border-radius: 8px;
+      padding: 16px 10px;
+      min-height: 360px;
+    }
+    .schedule-day-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-align: center;
+      color: var(--lime);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .time-block {
+      padding: 10px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+    }
+    .time-block:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .time-block.available {
+      background: rgba(204, 255, 0, 0.12);
+      border-left: 3px solid var(--lime);
+    }
+    .time-block.almost-full {
+      background: rgba(255, 71, 87, 0.12);
+      border-left: 3px solid var(--coral);
+    }
+    .time-block.full {
+      background: rgba(122, 125, 133, 0.1);
+      border-left: 3px solid var(--muted);
+      opacity: 0.5;
+    }
+    .time-block-time {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.5px;
+    }
+    .time-block-name {
+      font-size: 0.68rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .schedule-legend {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .legend-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 2px;
+    }
+    .legend-dot.lime { background: var(--lime); }
+    .legend-dot.coral { background: var(--coral); }
+    .legend-dot.gray { background: var(--muted); }
+
+    /* Block detail overlay */
+    .block-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(8,8,10,0.85);
+      backdrop-filter: blur(10px);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+    }
+    .block-overlay.active { display: flex; }
+    .block-detail {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 40px;
+      max-width: 400px;
+      width: 90%;
+      text-align: center;
+      position: relative;
+    }
+    .block-detail-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .block-detail h3 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+    .block-detail .detail-time {
+      color: var(--lime);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .block-detail p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    /* ========== COACHES ========== */
+    .coaches-section {
+      padding: 100px 0;
+      background: var(--charcoal);
+      position: relative;
+    }
+    .coaches-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    .coach-card {
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.04);
+      transition: transform 0.3s;
+    }
+    .coach-card:hover { transform: translateY(-6px); }
+    .coach-img-wrapper {
+      height: 320px;
+      overflow: hidden;
+      position: relative;
+    }
+    .coach-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    }
+    .coach-body {
+      padding: 24px;
+      margin-top: -20px;
+      position: relative;
+      z-index: 2;
+    }
+    .coach-body h3 {
+      font-size: 1.25rem;
+      margin-bottom: 2px;
+    }
+    .coach-specialty {
+      color: var(--lime);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .coach-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .coach-tag {
+      background: rgba(204, 255, 0, 0.1);
+      color: var(--lime);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 2px;
+      letter-spacing: 0.5px;
+    }
+    .coach-bio {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ========== TRANSFORMATION RESULTS ========== */
+    .results-section {
+      padding: 100px 0;
+      position: relative;
+      background: var(--bg);
+    }
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 50px;
+    }
+    .result-card {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      transition: border-color 0.3s;
+    }
+    .result-card:hover { border-color: var(--lime); }
+    .result-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-weight: 700;
+      color: var(--lime);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .result-label {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .result-sublabel {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.3);
+      margin-top: 4px;
+    }
+
+    /* ========== PRICING ========== */
+    .pricing-section {
+      padding: 100px 0;
+      background: var(--charcoal);
+    }
+    .pricing-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .pricing-bar {
+      display: grid;
+      grid-template-columns: 200px 1fr 120px 160px;
+      align-items: center;
+      gap: 20px;
+      padding: 24px 30px;
+      border-radius: 8px;
+      border: 2px solid rgba(204, 255, 0, 0.2);
+      background: var(--card);
+      transition: border-color 0.3s, transform 0.2s;
+    }
+    .pricing-bar:hover {
+      border-color: var(--lime);
+      transform: translateX(4px);
+    }
+    .pricing-bar.featured {
+      background: var(--lime);
+      border-color: var(--lime);
+    }
+    .pricing-bar.featured * { color: var(--navy); }
+
+    .pricing-name-wrap {
+      position: relative;
+    }
+    .pricing-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    .pricing-subtitle {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .featured .pricing-subtitle { color: rgba(10,14,26,0.6); }
+    .popular-badge {
+      display: inline-block;
+      background: var(--coral);
+      color: var(--white);
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 2px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+    .featured .popular-badge {
+      background: var(--navy);
+      color: var(--lime);
+    }
+
+    .pricing-features {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .featured .pricing-features { color: rgba(10,14,26,0.7); }
+
+    .pricing-price {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--lime);
+      text-align: center;
+    }
+    .pricing-price small {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--muted);
+      display: block;
+    }
+    .featured .pricing-price { color: var(--navy); }
+    .featured .pricing-price small { color: rgba(10,14,26,0.6); }
+
+    .pricing-cta {
+      text-align: right;
+    }
+    .pricing-cta a {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      transition: transform 0.2s, background 0.2s, color 0.2s;
+      border: 2px solid var(--lime);
+      color: var(--lime);
+      background: transparent;
+    }
+    .pricing-cta a:hover {
+      background: var(--lime);
+      color: var(--navy);
+      transform: scale(1.05);
+    }
+    .featured .pricing-cta a {
+      border-color: var(--navy);
+      color: var(--lime);
+      background: var(--navy);
+    }
+    .featured .pricing-cta a:hover {
+      background: var(--slate);
+    }
+
+    /* ========== TESTIMONIALS ========== */
+    .testimonials-section {
+      padding: 100px 0;
+      position: relative;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.04);
+      border-radius: 12px;
+      padding: 32px;
+      position: relative;
+      transition: transform 0.3s;
+    }
+    .testimonial-card:hover { transform: translateY(-4px); }
+    .quote-mark {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 4rem;
+      color: var(--lime);
+      line-height: 1;
+      margin-bottom: -10px;
+      opacity: 0.6;
+    }
+    .testimonial-text {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testimonial-author {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .testimonial-result {
+      color: var(--lime);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .testimonial-stars {
+      margin-top: 8px;
+      color: var(--lime);
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+    }
+
+    /* ========== CTA SECTION ========== */
+    .cta-section {
+      padding: 80px 0;
+      background: var(--lime);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 500px;
+      height: 500px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .cta-content {
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .cta-content h2 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      color: var(--navy);
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+    .cta-content .cta-sub {
+      color: rgba(10,14,26,0.6);
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+    }
+    .cta-form {
+      display: flex;
+      gap: 12px;
+      max-width: 700px;
+      margin: 0 auto 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .cta-form input {
+      flex: 1;
+      min-width: 180px;
+      padding: 16px 20px;
+      border: 2px solid rgba(10,14,26,0.15);
+      border-radius: 4px;
+      background: rgba(255,255,255,0.9);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--navy);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .cta-form input::placeholder {
+      color: rgba(10,14,26,0.4);
+    }
+    .cta-form input:focus {
+      border-color: var(--navy);
+    }
+    .cta-form button {
+      padding: 16px 36px;
+      background: var(--navy);
+      color: var(--lime);
+      border: none;
+      border-radius: 4px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta-form button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(10,14,26,0.3);
+    }
+    .cta-fine {
+      color: rgba(10,14,26,0.5);
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      padding: 50px 0 30px;
+      background: var(--navy);
+      border-top: 1px solid rgba(255,255,255,0.04);
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .footer-info h4 {
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: var(--lime);
+    }
+    .footer-info p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .footer-social {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding-top: 4px;
+    }
+    .footer-social a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.15);
+      color: var(--lime);
+      font-size: 1.1rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .footer-social a:hover {
+      background: var(--lime);
+      color: var(--navy);
+      transform: translateY(-3px);
+    }
+    .footer-copy {
+      text-align: right;
+      font-size: 0.8rem;
+      color: var(--muted);
+      align-self: center;
+    }
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.04);
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.2);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1024px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+      }
+      .hero-left {
+        padding-right: 0;
+        text-align: center;
+        transform: none;
+      }
+      .hero-left > * { transform: none; }
+      .hero-ctas { justify-content: center; }
+      .hero-sub { margin-left: auto; margin-right: auto; }
+      .hero-right { display: none; }
+
+      .hiit-grid { grid-template-columns: 1fr; }
+      .hiit-image { max-height: 350px; }
+      .hiit-image img { height: 350px; }
+
+      .coaches-grid { grid-template-columns: 1fr 1fr; }
+
+      .results-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .schedule-grid {
+        grid-template-columns: repeat(4, 1fr);
+        overflow-x: auto;
+      }
+
+      .pricing-bar {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        text-align: center;
+      }
+      .pricing-cta { text-align: center; }
+      .pricing-price { text-align: center; }
+
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .footer-social { justify-content: center; }
+      .footer-copy { text-align: center; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .hero { min-height: auto; padding-top: 100px; padding-bottom: 100px; }
+      .hero-heading { font-size: 2.8rem; }
+      .hero-stats-inner { grid-template-columns: 1fr; }
+      .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.06); padding: 16px 20px; }
+      .stat-item:last-child { border-bottom: none; }
+
+      .ticker-inner {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+      }
+
+      .hiit-section, .classes-section, .schedule-section, .coaches-section, .results-section, .pricing-section, .testimonials-section {
+        padding: 70px 0;
+      }
+
+      .benefits-grid { grid-template-columns: 1fr; }
+
+      .class-card { flex: 0 0 260px; }
+
+      .schedule-grid {
+        grid-template-columns: repeat(7, 120px);
+        overflow-x: auto;
+        padding-bottom: 10px;
+      }
+
+      .coaches-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+
+      .results-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+      .result-card { padding: 28px 16px; }
+
+      .testimonials-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+
+      .cta-form {
+        flex-direction: column;
+        padding: 0 10px;
+      }
+      .cta-form input { min-width: unset; }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-heading { font-size: 2.2rem; letter-spacing: -1px; }
+      .hero-ctas { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-outline { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2L6 16h6l-2 10 10-14h-6l2-10z" fill="#CCFF00" stroke="#CCFF00" stroke-width="1" stroke-linejoin="round"/>
+        </svg>
+        HIIT <span>FACTORY</span>
+      </a>
+      <div class="nav-links">
+        <a href="#classes">Classes</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#results">Results</a>
+        <a href="#free-class" class="nav-cta">Book Free Class</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#classes" onclick="closeMobile()">Classes</a>
+    <a href="#schedule" onclick="closeMobile()">Schedule</a>
+    <a href="#coaches" onclick="closeMobile()">Coaches</a>
+    <a href="#pricing" onclick="closeMobile()">Pricing</a>
+    <a href="#results" onclick="closeMobile()">Results</a>
+    <a href="#free-class" class="mobile-cta" onclick="closeMobile()">Book Free Class</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="geo-grid"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">Brooklyn's #1 HIIT Studio</div>
+        <h1 class="hero-heading">
+          BURN.<br>BUILD.<br>REPEAT.
+          <span class="accent">45 minutes is all you need</span>
+        </h1>
+        <p class="hero-sub">Science-backed interval training that torches up to 750 calories per session. Fast workouts. Real results. Zero excuses.</p>
+        <div class="hero-ctas">
+          <a href="#free-class" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M9 1L3 9h4L6 15l6-8H8l1-6z" fill="currentColor"/></svg>
+            Start Free Trial
+          </a>
+          <a href="#schedule" class="btn-outline">See Schedule</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=1000&q=80" alt="High-intensity interval training session at HIIT Factory" loading="eager" />
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stats-inner">
+        <div class="stat-item">
+          <div class="stat-number" data-target="750" data-suffix="+">0</div>
+          <div class="stat-label">Calories Per Session</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="10000" data-suffix="+">0</div>
+          <div class="stat-label">Classes Taught</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="2500" data-suffix="+">0</div>
+          <div class="stat-label">Active Members</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COUNTDOWN TICKER ===== -->
+  <div class="ticker">
+    <div class="container ticker-inner">
+      <span class="ticker-label">Next Class Starts In:</span>
+      <div class="ticker-clock">
+        <span class="ticker-digit" id="tickHr">01</span>
+        <span class="ticker-sep">:</span>
+        <span class="ticker-digit" id="tickMin">23</span>
+        <span class="ticker-sep">:</span>
+        <span class="ticker-digit" id="tickSec">45</span>
+      </div>
+      <span class="ticker-class">The Furnace &mdash; Full Body HIIT</span>
+      <span class="ticker-spots"><span class="dot"></span> 4 Spots Left</span>
+    </div>
+  </div>
+
+  <!-- ===== WHAT IS HIIT ===== -->
+  <section class="hiit-section" id="about">
+    <div class="container">
+      <div class="hiit-grid">
+        <div class="hiit-image reveal-left">
+          <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?w=800&q=80" alt="Group HIIT training session" loading="lazy" />
+        </div>
+        <div class="hiit-content reveal-right">
+          <span class="section-tag">The Method</span>
+          <h2>Science-Backed Training That Actually Works</h2>
+          <p>High-Intensity Interval Training alternates between explosive all-out effort and active recovery. This proven method keeps your metabolism elevated for up to 48 hours after your workout — meaning you keep burning calories long after you leave the studio. Every session is designed by certified coaches using heart-rate tracking to keep you in the optimal training zone.</p>
+          <div class="benefits-grid">
+            <div class="benefit-card">
+              <div class="benefit-icon">🔥</div>
+              <h4>Burn 750+ Calories</h4>
+              <p>Torch more in 45 min than an hour of steady cardio</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">⚡</div>
+              <h4>48hr Afterburn Effect</h4>
+              <p>Elevated metabolism for two full days post-workout</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">💪</div>
+              <h4>Build Lean Muscle</h4>
+              <p>Resistance-integrated intervals sculpt and tone</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">📈</div>
+              <h4>Boost Metabolism</h4>
+              <p>Permanently increase your resting metabolic rate</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLASS TYPES ===== -->
+  <section class="classes-section" id="classes">
+    <div class="geo-grid"></div>
+    <div class="section-header reveal">
+      <span class="section-tag">Our Classes</span>
+      <h2>Choose Your Challenge</h2>
+    </div>
+    <div class="slider-wrapper container">
+      <div class="slider-controls">
+        <button class="slider-btn" id="sliderPrev" aria-label="Previous class">&larr;</button>
+        <button class="slider-btn" id="sliderNext" aria-label="Next class">&rarr;</button>
+      </div>
+      <div class="slider-track" id="sliderTrack">
+        <!-- The Furnace -->
+        <article class="class-card">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="The Furnace - full body HIIT class" loading="lazy" />
+          <div class="class-card-body">
+            <h3>The Furnace</h3>
+            <div class="class-meta">
+              <span class="class-duration">45 min</span>
+              <div class="intensity-dots">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+              </div>
+            </div>
+            <p>Our signature full-body assault. Combines strength, cardio, and plyometrics for maximum calorie burn. Not for the faint of heart.</p>
+            <a href="#free-class" class="book-link">Book Now &rarr;</a>
+          </div>
+        </article>
+        <!-- Upper Body Blitz -->
+        <article class="class-card">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Upper Body Blitz class" loading="lazy" />
+          <div class="class-card-body">
+            <h3>Upper Body Blitz</h3>
+            <div class="class-meta">
+              <span class="class-duration">40 min</span>
+              <div class="intensity-dots">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span>
+              </div>
+            </div>
+            <p>Targeted intervals for chest, back, shoulders, and arms. Heavy ropes, kettlebells, and bodyweight combos that build serious definition.</p>
+            <a href="#free-class" class="book-link">Book Now &rarr;</a>
+          </div>
+        </article>
+        <!-- Core Crusher -->
+        <article class="class-card">
+          <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=600&q=80" alt="Core Crusher class" loading="lazy" />
+          <div class="class-card-body">
+            <h3>Core Crusher</h3>
+            <div class="class-meta">
+              <span class="class-duration">35 min</span>
+              <div class="intensity-dots">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span>
+              </div>
+            </div>
+            <p>Focused core destruction. Planks, Russian twists, and anti-rotation drills designed to build a rock-solid midsection and improve stability.</p>
+            <a href="#free-class" class="book-link">Book Now &rarr;</a>
+          </div>
+        </article>
+        <!-- Leg Day Inferno -->
+        <article class="class-card">
+          <img src="https://images.unsplash.com/photo-1434682881908-b43d0467b798?w=600&q=80" alt="Leg Day Inferno class" loading="lazy" />
+          <div class="class-card-body">
+            <h3>Leg Day Inferno</h3>
+            <div class="class-meta">
+              <span class="class-duration">45 min</span>
+              <div class="intensity-dots">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+              </div>
+            </div>
+            <p>Squats, lunges, box jumps, and sled pushes. Your legs will hate you tomorrow but thank you next month. Pure lower body power.</p>
+            <a href="#free-class" class="book-link">Book Now &rarr;</a>
+          </div>
+        </article>
+        <!-- Tabata Rush -->
+        <article class="class-card">
+          <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80" alt="Tabata Rush class" loading="lazy" />
+          <div class="class-card-body">
+            <h3>Tabata Rush</h3>
+            <div class="class-meta">
+              <span class="class-duration">30 min</span>
+              <div class="intensity-dots">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+              </div>
+            </div>
+            <p>20 seconds on, 10 seconds off. Eight rounds per exercise. The fastest, most efficient workout in our lineup. Maximum output, zero wasted time.</p>
+            <a href="#free-class" class="book-link">Book Now &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCHEDULE ===== -->
+  <section class="schedule-section" id="schedule">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Weekly Schedule</span>
+        <h2>Find Your Time Slot</h2>
+      </div>
+      <div class="schedule-grid reveal">
+        <!-- Monday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Mon</div>
+          <div class="time-block available" data-class="The Furnace" data-time="6:00 AM" data-spots="8 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">6:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block available" data-class="Core Crusher" data-time="7:30 AM" data-spots="12 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">7:30 AM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+          <div class="time-block almost-full" data-class="Upper Body Blitz" data-time="12:00 PM" data-spots="2 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">12:00 PM</div>
+            <div class="time-block-name">Upper Blitz</div>
+          </div>
+          <div class="time-block available" data-class="Tabata Rush" data-time="5:30 PM" data-spots="6 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">5:30 PM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+          <div class="time-block almost-full" data-class="The Furnace" data-time="7:00 PM" data-spots="1 spot left" data-coach="Coach Marcus">
+            <div class="time-block-time">7:00 PM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+        </div>
+        <!-- Tuesday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Tue</div>
+          <div class="time-block available" data-class="Leg Day Inferno" data-time="6:00 AM" data-spots="10 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">6:00 AM</div>
+            <div class="time-block-name">Leg Inferno</div>
+          </div>
+          <div class="time-block available" data-class="Tabata Rush" data-time="7:30 AM" data-spots="9 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">7:30 AM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+          <div class="time-block available" data-class="Core Crusher" data-time="12:00 PM" data-spots="7 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">12:00 PM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+          <div class="time-block almost-full" data-class="The Furnace" data-time="5:30 PM" data-spots="3 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">5:30 PM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block full" data-class="Upper Body Blitz" data-time="7:00 PM" data-spots="Full" data-coach="Coach Marcus">
+            <div class="time-block-time">7:00 PM</div>
+            <div class="time-block-name">Upper Blitz</div>
+          </div>
+        </div>
+        <!-- Wednesday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Wed</div>
+          <div class="time-block available" data-class="The Furnace" data-time="6:00 AM" data-spots="11 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">6:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block available" data-class="Upper Body Blitz" data-time="7:30 AM" data-spots="8 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">7:30 AM</div>
+            <div class="time-block-name">Upper Blitz</div>
+          </div>
+          <div class="time-block almost-full" data-class="Tabata Rush" data-time="12:00 PM" data-spots="2 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">12:00 PM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+          <div class="time-block available" data-class="Leg Day Inferno" data-time="5:30 PM" data-spots="5 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">5:30 PM</div>
+            <div class="time-block-name">Leg Inferno</div>
+          </div>
+          <div class="time-block available" data-class="Core Crusher" data-time="7:00 PM" data-spots="7 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">7:00 PM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+        </div>
+        <!-- Thursday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Thu</div>
+          <div class="time-block almost-full" data-class="The Furnace" data-time="6:00 AM" data-spots="2 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">6:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block available" data-class="Core Crusher" data-time="7:30 AM" data-spots="10 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">7:30 AM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+          <div class="time-block available" data-class="Leg Day Inferno" data-time="12:00 PM" data-spots="6 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">12:00 PM</div>
+            <div class="time-block-name">Leg Inferno</div>
+          </div>
+          <div class="time-block full" data-class="Tabata Rush" data-time="5:30 PM" data-spots="Full" data-coach="Coach Aisha">
+            <div class="time-block-time">5:30 PM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+          <div class="time-block available" data-class="Upper Body Blitz" data-time="7:00 PM" data-spots="4 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">7:00 PM</div>
+            <div class="time-block-name">Upper Blitz</div>
+          </div>
+        </div>
+        <!-- Friday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Fri</div>
+          <div class="time-block available" data-class="The Furnace" data-time="6:00 AM" data-spots="9 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">6:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block almost-full" data-class="Tabata Rush" data-time="7:30 AM" data-spots="1 spot left" data-coach="Coach Jenna">
+            <div class="time-block-time">7:30 AM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+          <div class="time-block available" data-class="Upper Body Blitz" data-time="12:00 PM" data-spots="8 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">12:00 PM</div>
+            <div class="time-block-name">Upper Blitz</div>
+          </div>
+          <div class="time-block available" data-class="Leg Day Inferno" data-time="5:30 PM" data-spots="5 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">5:30 PM</div>
+            <div class="time-block-name">Leg Inferno</div>
+          </div>
+          <div class="time-block almost-full" data-class="Core Crusher" data-time="7:00 PM" data-spots="3 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">7:00 PM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+        </div>
+        <!-- Saturday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Sat</div>
+          <div class="time-block available" data-class="The Furnace" data-time="8:00 AM" data-spots="12 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">8:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block almost-full" data-class="Leg Day Inferno" data-time="9:30 AM" data-spots="2 spots left" data-coach="Coach Aisha">
+            <div class="time-block-time">9:30 AM</div>
+            <div class="time-block-name">Leg Inferno</div>
+          </div>
+          <div class="time-block available" data-class="Tabata Rush" data-time="11:00 AM" data-spots="7 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">11:00 AM</div>
+            <div class="time-block-name">Tabata Rush</div>
+          </div>
+        </div>
+        <!-- Sunday -->
+        <div class="schedule-day">
+          <div class="schedule-day-name">Sun</div>
+          <div class="time-block available" data-class="The Furnace" data-time="9:00 AM" data-spots="15 spots left" data-coach="Coach Marcus">
+            <div class="time-block-time">9:00 AM</div>
+            <div class="time-block-name">The Furnace</div>
+          </div>
+          <div class="time-block available" data-class="Core Crusher" data-time="10:30 AM" data-spots="10 spots left" data-coach="Coach Jenna">
+            <div class="time-block-time">10:30 AM</div>
+            <div class="time-block-name">Core Crusher</div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-legend">
+        <div class="legend-item"><span class="legend-dot lime"></span> Available</div>
+        <div class="legend-item"><span class="legend-dot coral"></span> Almost Full</div>
+        <div class="legend-item"><span class="legend-dot gray"></span> Full</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Detail Overlay -->
+  <div class="block-overlay" id="blockOverlay">
+    <div class="block-detail">
+      <button class="block-detail-close" id="blockClose">&times;</button>
+      <h3 id="detailClass">Class Name</h3>
+      <div class="detail-time" id="detailTime">6:00 AM</div>
+      <p id="detailInfo">Coach info and spots</p>
+      <a href="#free-class" class="btn-primary" style="font-size:0.8rem;" onclick="document.getElementById('blockOverlay').classList.remove('active')">Book This Class</a>
+    </div>
+  </div>
+
+  <!-- ===== COACHES ===== -->
+  <section class="coaches-section" id="coaches">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Expert Coaches</span>
+        <h2>Your Guides to the Grind</h2>
+      </div>
+      <div class="coaches-grid">
+        <div class="coach-card reveal">
+          <div class="coach-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&q=80" alt="Coach Marcus Rivera" loading="lazy" />
+          </div>
+          <div class="coach-body">
+            <h3>Marcus Rivera</h3>
+            <div class="coach-specialty">Head Coach &mdash; Strength & Conditioning</div>
+            <div class="coach-tags">
+              <span class="coach-tag">NASM-CPT</span>
+              <span class="coach-tag">CSCS</span>
+              <span class="coach-tag">CrossFit L2</span>
+            </div>
+            <p class="coach-bio">Former D1 athlete turned fitness evangelist. Marcus designed The Furnace and has coached over 5,000 sessions. His energy is contagious and his programming is relentless.</p>
+          </div>
+        </div>
+        <div class="coach-card reveal">
+          <div class="coach-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=500&q=80" alt="Coach Aisha Thompson" loading="lazy" />
+          </div>
+          <div class="coach-body">
+            <h3>Aisha Thompson</h3>
+            <div class="coach-specialty">Lead Coach &mdash; Metabolic Training</div>
+            <div class="coach-tags">
+              <span class="coach-tag">ACE-CPT</span>
+              <span class="coach-tag">Precision Nutrition</span>
+              <span class="coach-tag">TRX</span>
+            </div>
+            <p class="coach-bio">Aisha's classes are scientifically precise and devastatingly effective. She specializes in metabolic conditioning and has helped hundreds of members hit body composition goals.</p>
+          </div>
+        </div>
+        <div class="coach-card reveal">
+          <div class="coach-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=500&q=80" alt="Coach Jenna Park" loading="lazy" />
+          </div>
+          <div class="coach-body">
+            <h3>Jenna Park</h3>
+            <div class="coach-specialty">Coach &mdash; Tabata & Core Specialist</div>
+            <div class="coach-tags">
+              <span class="coach-tag">ISSA-CPT</span>
+              <span class="coach-tag">Kettlebell Cert</span>
+              <span class="coach-tag">FMS</span>
+            </div>
+            <p class="coach-bio">Don't let her smile fool you. Jenna's Tabata Rush classes are legendary for pushing limits. She believes every person has a level they haven't reached yet — and she'll get you there.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRANSFORMATION RESULTS ===== -->
+  <section class="results-section" id="results">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Proven Results</span>
+        <h2>The Numbers Don't Lie</h2>
+      </div>
+      <div class="results-grid">
+        <div class="result-card reveal">
+          <div class="result-number" data-target="18" data-suffix=" lbs">0</div>
+          <div class="result-label">Average Weight Lost</div>
+          <div class="result-sublabel">in 12 weeks</div>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number" data-target="6" data-suffix="%">0</div>
+          <div class="result-label">Body Fat Decrease</div>
+          <div class="result-sublabel">average member result</div>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number" data-target="89" data-suffix="%">0</div>
+          <div class="result-label">Hit PR Goals</div>
+          <div class="result-sublabel">within first 8 weeks</div>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number" data-target="94" data-suffix="%">0</div>
+          <div class="result-label">Retention Rate</div>
+          <div class="result-sublabel">members who stay 12+ months</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Membership</span>
+        <h2>Invest in Your Transformation</h2>
+      </div>
+      <div class="pricing-bars reveal">
+        <!-- Starter -->
+        <div class="pricing-bar">
+          <div class="pricing-name-wrap">
+            <div class="pricing-name">Starter</div>
+            <div class="pricing-subtitle">8 classes per month</div>
+          </div>
+          <div class="pricing-features">8 group HIIT classes &bull; Heart-rate tracking &bull; Locker access &bull; HIIT Factory app</div>
+          <div class="pricing-price">$79<small>/month</small></div>
+          <div class="pricing-cta"><a href="#free-class">Get Started</a></div>
+        </div>
+        <!-- Unlimited -->
+        <div class="pricing-bar featured">
+          <div class="pricing-name-wrap">
+            <div class="pricing-name">Unlimited</div>
+            <div class="pricing-subtitle">Unlimited monthly classes</div>
+            <span class="popular-badge">Most Popular</span>
+          </div>
+          <div class="pricing-features">Unlimited classes &bull; Priority booking &bull; Guest passes (2/mo) &bull; Recovery zone access &bull; InBody scans</div>
+          <div class="pricing-price">$129<small>/month</small></div>
+          <div class="pricing-cta"><a href="#free-class">Get Started</a></div>
+        </div>
+        <!-- Elite -->
+        <div class="pricing-bar">
+          <div class="pricing-name-wrap">
+            <div class="pricing-name">Elite</div>
+            <div class="pricing-subtitle">Unlimited + nutrition coaching</div>
+          </div>
+          <div class="pricing-features">Everything in Unlimited &bull; 1-on-1 nutrition coaching &bull; Custom meal plans &bull; Monthly body comp analysis &bull; Private session (1/mo)</div>
+          <div class="pricing-price">$179<small>/month</small></div>
+          <div class="pricing-cta"><a href="#free-class">Get Started</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Member Stories</span>
+        <h2>Real People. Real Results.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p class="testimonial-text">I've tried every gym and program out there. HIIT Factory is different. The coaches actually care, the programming is smart, and I've never been in better shape. The energy in those classes is unmatched.</p>
+          <div class="testimonial-author">Mike D.</div>
+          <div class="testimonial-result">Lost 30 lbs in 3 months</div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p class="testimonial-text">As a mom of three, I needed something efficient that actually works. 45 minutes, in and out, and I'm burning calories for the rest of the day. The Tabata Rush class changed my life.</p>
+          <div class="testimonial-author">Sarah L.</div>
+          <div class="testimonial-result">Dropped 4 dress sizes in 4 months</div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p class="testimonial-text">The Furnace is no joke. I walked in skeptical and walked out hooked. Six months later I've hit every fitness goal I set. The community here pushes you to be better every single day.</p>
+          <div class="testimonial-author">James K.</div>
+          <div class="testimonial-result">Hit his first sub-7 min mile at 42</div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section" id="free-class">
+    <div class="container cta-content">
+      <h2>YOUR FIRST CLASS IS ON US</h2>
+      <p class="cta-sub">Show up. Give everything. See why 2,500+ members chose HIIT Factory.</p>
+      <form class="cta-form" onsubmit="event.preventDefault(); alert('Thank you! We\'ll be in touch to schedule your free class.');">
+        <input type="text" placeholder="Your Name" required aria-label="Your name" />
+        <input type="email" placeholder="Email Address" required aria-label="Email address" />
+        <input type="tel" placeholder="Phone Number" aria-label="Phone number" />
+        <button type="submit">Claim Free Class</button>
+      </form>
+      <p class="cta-fine">No commitment. No credit card. Just sweat.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <h4>HIIT Factory</h4>
+          <p>
+            229 Forge Avenue, Brooklyn, NY 11201<br>
+            Mon&ndash;Fri: 5:30 AM &ndash; 9:00 PM<br>
+            Sat: 7:00 AM &ndash; 2:00 PM<br>
+            Sun: 8:00 AM &ndash; 1:00 PM<br>
+            (555) 440-1945
+          </p>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.88-2.88 2.89 2.89 0 012.88-2.88c.28 0 .55.04.81.11v-3.5a6.37 6.37 0 00-.81-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.19 8.19 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.16z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.13C5.12 19.58 12 19.58 12 19.58s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.45z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+        <div class="footer-copy">
+          &copy; 2026 HIIT Factory. All rights reserved.
+        </div>
+      </div>
+      <div class="footer-bottom">Built with sweat, science, and zero shortcuts.</div>
+    </div>
+  </footer>
+
+  <script>
+    // ===== NAV SCROLL =====
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ===== HAMBURGER =====
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+    function closeMobile() {
+      hamburger.classList.remove('active');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // ===== SLIDER =====
+    const track = document.getElementById('sliderTrack');
+    const prevBtn = document.getElementById('sliderPrev');
+    const nextBtn = document.getElementById('sliderNext');
+    const scrollAmt = 324;
+
+    nextBtn.addEventListener('click', () => {
+      track.scrollBy({ left: scrollAmt, behavior: 'smooth' });
+    });
+    prevBtn.addEventListener('click', () => {
+      track.scrollBy({ left: -scrollAmt, behavior: 'smooth' });
+    });
+
+    // Touch swipe support
+    let touchStartX = 0;
+    track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', e => {
+      const diff = touchStartX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 50) {
+        track.scrollBy({ left: diff > 0 ? scrollAmt : -scrollAmt, behavior: 'smooth' });
+      }
+    }, { passive: true });
+
+    // ===== COUNTDOWN TICKER =====
+    function updateTicker() {
+      const now = new Date();
+      // Next class at the next round hour or half hour
+      const nextClass = new Date(now);
+      nextClass.setMinutes(now.getMinutes() < 30 ? 30 : 60, 0, 0);
+      if (nextClass <= now) nextClass.setMinutes(nextClass.getMinutes() + 30);
+
+      const diff = Math.max(0, nextClass - now);
+      const h = Math.floor(diff / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+
+      document.getElementById('tickHr').textContent = String(h).padStart(2, '0');
+      document.getElementById('tickMin').textContent = String(m).padStart(2, '0');
+      document.getElementById('tickSec').textContent = String(s).padStart(2, '0');
+    }
+    updateTicker();
+    setInterval(updateTicker, 1000);
+
+    // ===== SCHEDULE OVERLAY =====
+    const overlay = document.getElementById('blockOverlay');
+    const closeOverlay = document.getElementById('blockClose');
+
+    document.querySelectorAll('.time-block').forEach(block => {
+      block.addEventListener('click', () => {
+        document.getElementById('detailClass').textContent = block.dataset.class;
+        document.getElementById('detailTime').textContent = block.dataset.time;
+        document.getElementById('detailInfo').textContent = block.dataset.coach + ' • ' + block.dataset.spots;
+        overlay.classList.add('active');
+      });
+    });
+    closeOverlay.addEventListener('click', () => overlay.classList.remove('active'));
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) overlay.classList.remove('active');
+    });
+
+    // ===== INTERSECTION OBSERVER: REVEAL ANIMATIONS =====
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // ===== ANIMATED COUNTERS =====
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    document.querySelectorAll('[data-target]').forEach(el => {
+      counterObserver.observe(el);
+    });
+
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.target);
+      const suffix = el.dataset.suffix || '';
+      const duration = 2000;
+      const start = performance.now();
+
+      function update(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / duration, 1);
+        // Ease out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(eased * target);
+
+        el.textContent = current.toLocaleString() + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        }
+      }
+      requestAnimationFrame(update);
+    }
+  </script>
+</body>
+</html>

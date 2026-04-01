@@ -1,0 +1,1896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Functional Fitness Lab - Train for life with scalable functional training programs. All levels welcome. CrossFit WODs, Olympic Lifting, Mobility, Nutrition Coaching and Open Gym.">
+    <meta name="keywords" content="functional fitness, CrossFit, Olympic lifting, mobility, personal training, group fitness, scalable workouts">
+    <title>Functional Fitness Lab | Train for Life, Not Just the Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HealthClub",
+        "name": "Functional Fitness Lab",
+        "description": "Community-driven functional training gym focused on real-world movement patterns, inclusivity, and all-levels programming.",
+        "url": "https://functionalfitnesslab.com",
+        "telephone": "(555) 347-8820",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1240 Movement Way, Suite 100",
+            "addressLocality": "Austin",
+            "addressRegion": "TX",
+            "postalCode": "78701"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "280"
+        },
+        "openingHoursSpecification": [
+            {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "05:00","closes": "21:00"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "07:00","closes": "17:00"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Sunday","opens": "08:00","closes": "14:00"}
+        ]
+    }
+    </script>
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+            color: #0F172A;
+            background: #FFFFFF;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.2; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        ul { list-style: none; }
+        button, input, select, textarea { font-family: inherit; font-size: inherit; border: none; outline: none; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+        /* ===== UTILITY ===== */
+        .badge-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            letter-spacing: 0.03em;
+        }
+        .badge-teal { background: rgba(13,148,136,0.1); color: #0D9488; }
+        .badge-amber { background: rgba(245,158,11,0.15); color: #D97706; }
+        .badge-green { background: rgba(16,185,129,0.15); color: #059669; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-primary { background: #0D9488; color: #fff; }
+        .btn-primary:hover { background: #0F766E; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(13,148,136,0.3); }
+        .btn-outline { background: transparent; color: #0D9488; border: 2px solid #0D9488; }
+        .btn-outline:hover { background: #0D9488; color: #fff; }
+        .btn-white { background: #fff; color: #0D9488; }
+        .btn-white:hover { background: #F1F5F9; transform: translateY(-2px); }
+        .btn-amber { background: #F59E0B; color: #fff; }
+        .btn-amber:hover { background: #D97706; transform: translateY(-2px); }
+        .section-label {
+            display: inline-block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #0D9488;
+            margin-bottom: 12px;
+        }
+        .section-heading {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+        .section-subtext {
+            font-size: 1.1rem;
+            color: #475569;
+            max-width: 600px;
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #fff;
+            z-index: 1000;
+            transition: box-shadow 0.3s ease;
+        }
+        .navbar.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+        .navbar-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .nav-logo-icon {
+            width: 38px;
+            height: 38px;
+            background: #0D9488;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .nav-logo-icon::after {
+            content: 'F';
+            color: #fff;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1rem;
+        }
+        .nav-logo-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            letter-spacing: 0.06em;
+            color: #0F172A;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #475569;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover { color: #0D9488; }
+        .nav-cta .btn { padding: 10px 22px; font-size: 0.85rem; }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            padding: 4px;
+        }
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2.5px;
+            background: #0F172A;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+        .mobile-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15,23,42,0.95);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        .mobile-overlay.active { opacity: 1; pointer-events: all; }
+        .mobile-overlay a {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #fff;
+            transition: color 0.3s;
+        }
+        .mobile-overlay a:hover { color: #0D9488; }
+        .mobile-overlay .btn-primary { margin-top: 16px; }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 50%, #F1F5F9 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0;
+            width: 50%;
+            height: 100%;
+            background-image: radial-gradient(circle at 2px 2px, rgba(13,148,136,0.06) 1px, transparent 0);
+            background-size: 32px 32px;
+            pointer-events: none;
+        }
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+        .hero-text .badge-pill { margin-bottom: 20px; }
+        .hero-text h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            color: #0F172A;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        .hero-text h1 span { color: #0D9488; }
+        .hero-text p {
+            font-size: 1.15rem;
+            color: #475569;
+            margin-bottom: 32px;
+            max-width: 480px;
+            line-height: 1.7;
+        }
+        .hero-ctas { display: flex; gap: 16px; margin-bottom: 40px; flex-wrap: wrap; }
+        .trust-row {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .trust-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(13,148,136,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .trust-icon svg { width: 20px; height: 20px; color: #0D9488; }
+        .trust-label { font-size: 0.85rem; color: #475569; }
+        .trust-label strong { display: block; color: #0F172A; font-weight: 700; font-size: 1rem; }
+        .hero-image {
+            position: relative;
+        }
+        .hero-image-accent {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            background: #0D9488;
+            border-radius: 20px;
+            opacity: 0.15;
+        }
+        .hero-image img {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        /* ===== WOD BANNER ===== */
+        .wod-banner {
+            background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+            padding: 32px 0;
+            color: #fff;
+        }
+        .wod-inner {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+        .wod-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .wod-label svg { width: 28px; height: 28px; color: #F59E0B; }
+        .wod-label-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .wod-label-text span {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #F59E0B;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .wod-label-text strong {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+        .wod-divider {
+            width: 1px;
+            height: 48px;
+            background: rgba(255,255,255,0.2);
+            flex-shrink: 0;
+        }
+        .wod-movements {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            flex: 1;
+        }
+        .wod-movement {
+            background: rgba(255,255,255,0.12);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        .wod-scaling {
+            display: flex;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .wod-scale-btn {
+            padding: 10px 20px;
+            background: transparent;
+            color: rgba(255,255,255,0.7);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            border: none;
+        }
+        .wod-scale-btn.active {
+            background: #fff;
+            color: #0D9488;
+        }
+
+        /* ===== FEATURES ===== */
+        .features {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+        }
+        .feature-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 36px 28px;
+            border-top: 4px solid #0D9488;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.08); }
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: rgba(13,148,136,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .feature-icon svg { width: 28px; height: 28px; color: #0D9488; }
+        .feature-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .feature-card p {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        .feature-link {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.88rem;
+            color: #0D9488;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: gap 0.3s;
+        }
+        .feature-link:hover { gap: 10px; }
+
+        /* ===== PROGRAMS ===== */
+        .programs {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .program-tabs {
+            display: flex;
+            gap: 4px;
+            background: #F1F5F9;
+            border-radius: 12px;
+            padding: 4px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            overflow-x: auto;
+        }
+        .program-tab {
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.88rem;
+            cursor: pointer;
+            white-space: nowrap;
+            background: transparent;
+            color: #475569;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        .program-tab.active {
+            background: #fff;
+            color: #0D9488;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .program-tab:hover:not(.active) { color: #0F172A; }
+        .program-content {
+            display: none;
+        }
+        .program-content.active { display: grid; }
+        .program-content {
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+        .program-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 12px 36px rgba(0,0,0,0.08);
+        }
+        .program-info h3 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        .program-info > p {
+            color: #475569;
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        .program-features {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .program-features li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+        .program-features li svg { width: 18px; height: 18px; color: #10B981; flex-shrink: 0; }
+        .program-meta {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        .program-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: #475569;
+        }
+        .program-meta-item svg { width: 16px; height: 16px; color: #0D9488; }
+
+        /* ===== ALL LEVELS ===== */
+        .all-levels {
+            padding: 80px 0;
+            background: #0F172A;
+            color: #fff;
+        }
+        .all-levels .section-label { color: #F59E0B; }
+        .all-levels .section-subtext { color: #94A3B8; }
+        .levels-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+        .level-card {
+            background: #1E293B;
+            border-radius: 16px;
+            padding: 32px 24px;
+            border-top: 4px solid transparent;
+        }
+        .level-card.beginner { border-top-color: #10B981; }
+        .level-card.scaled { border-top-color: #F59E0B; }
+        .level-card.rx { border-top-color: #0D9488; }
+        .level-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .level-header .badge-pill { font-size: 0.75rem; }
+        .level-header h4 { font-size: 1.1rem; font-weight: 700; }
+        .level-exercise {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            font-size: 0.92rem;
+        }
+        .level-exercise:last-child { border-bottom: none; }
+        .level-exercise .name { color: #CBD5E1; }
+        .level-exercise .detail {
+            color: #fff;
+            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .all-levels-message {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.2rem;
+            color: #94A3B8;
+            font-style: italic;
+        }
+        .all-levels-message strong { color: #F59E0B; font-style: normal; }
+
+        /* ===== COACHES ===== */
+        .coaches {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+        .coaches-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+        }
+        .coach-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .coach-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.08); }
+        .coach-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .coach-body { padding: 24px; }
+        .coach-body h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 2px; }
+        .coach-role { font-size: 0.88rem; color: #0D9488; font-weight: 500; margin-bottom: 12px; }
+        .coach-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+        .coach-tag {
+            padding: 4px 10px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: rgba(13,148,136,0.08);
+            color: #0D9488;
+        }
+        .coach-specialty {
+            font-size: 0.88rem;
+            color: #475569;
+            margin-bottom: 10px;
+        }
+        .coach-exp {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #0F172A;
+            background: #F1F5F9;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+
+        /* ===== COMMUNITY ===== */
+        .community {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+        .stat-card {
+            text-align: center;
+            padding: 28px 20px;
+            background: #F8FAFC;
+            border-radius: 16px;
+            border: 1px solid #E2E8F0;
+        }
+        .stat-number {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            font-weight: 800;
+            color: #0D9488;
+            margin-bottom: 4px;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            color: #475569;
+            font-weight: 500;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 220px 220px;
+            gap: 16px;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+        .gallery-grid img:hover { transform: scale(1.03); }
+
+        /* ===== PRICING ===== */
+        .pricing {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+            align-items: start;
+        }
+        .price-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 36px 28px;
+            border: 2px solid #E2E8F0;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        .price-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.08); }
+        .price-card.featured {
+            background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+            color: #fff;
+            border-color: transparent;
+            transform: scale(1.04);
+        }
+        .price-card.featured:hover { transform: scale(1.04) translateY(-4px); }
+        .price-card.featured .price-amount { color: #fff; }
+        .price-card.featured .price-period { color: rgba(255,255,255,0.7); }
+        .price-card.featured .price-feature { color: rgba(255,255,255,0.9); }
+        .price-card.featured .price-feature svg { color: #F59E0B; }
+        .price-badge-wrapper {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .price-badge-popular {
+            background: #F59E0B;
+            color: #fff;
+            padding: 6px 18px;
+            border-radius: 100px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .price-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .price-amount {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: #0F172A;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .price-amount sup { font-size: 1.25rem; vertical-align: top; position: relative; top: 8px; }
+        .price-period { font-size: 0.88rem; color: #475569; margin-bottom: 28px; }
+        .price-features { text-align: left; margin-bottom: 28px; }
+        .price-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 0.92rem;
+            color: #334155;
+        }
+        .price-feature svg { width: 18px; height: 18px; color: #10B981; flex-shrink: 0; }
+        .price-card .btn { width: 100%; }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            padding: 80px 0;
+            background: #F1F5F9;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+        }
+        .testimonial-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+        .testimonial-quote {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 3rem;
+            line-height: 1;
+            color: #0D9488;
+            margin-bottom: 12px;
+        }
+        .testimonial-text {
+            font-size: 1rem;
+            color: #334155;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        .testimonial-stars {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 12px;
+        }
+        .testimonial-stars svg { width: 16px; height: 16px; color: #F59E0B; fill: #F59E0B; }
+        .testimonial-author strong {
+            display: block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+        .testimonial-meta {
+            font-size: 0.82rem;
+            color: #94A3B8;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 48px;
+        }
+        .contact-form h3 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        .contact-form > p {
+            color: #475569;
+            margin-bottom: 28px;
+        }
+        .form-group { margin-bottom: 18px; }
+        .form-group label {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 13px 16px;
+            border: 2px solid #E2E8F0;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            color: #0F172A;
+            background: #F8FAFC;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group select:focus { border-color: #0D9488; background: #fff; }
+        .form-group input::placeholder { color: #94A3B8; }
+        .contact-form .btn { width: 100%; margin-top: 8px; padding: 16px; font-size: 1rem; }
+        .contact-info-card {
+            background: #F8FAFC;
+            border-radius: 16px;
+            padding: 32px;
+            height: fit-content;
+        }
+        .contact-info-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .contact-info-item:last-child { margin-bottom: 0; }
+        .contact-info-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: rgba(13,148,136,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-info-icon svg { width: 20px; height: 20px; color: #0D9488; }
+        .contact-info-text h4 { font-size: 0.92rem; font-weight: 700; margin-bottom: 4px; }
+        .contact-info-text p { font-size: 0.88rem; color: #475569; line-height: 1.5; }
+        .contact-badges {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid #E2E8F0;
+        }
+        .contact-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #0D9488;
+            background: rgba(13,148,136,0.06);
+            padding: 8px 14px;
+            border-radius: 100px;
+        }
+        .contact-badge svg { width: 14px; height: 14px; }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #0F172A;
+            color: #94A3B8;
+            padding: 60px 0 32px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-brand .nav-logo { margin-bottom: 12px; }
+        .footer-brand .nav-logo-text { color: #fff; }
+        .footer-brand p { font-size: 0.88rem; line-height: 1.6; margin-bottom: 20px; }
+        .footer-social { display: flex; gap: 12px; }
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: #1E293B;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+        .footer-social a:hover { background: #0D9488; }
+        .footer-social svg { width: 18px; height: 18px; color: #94A3B8; }
+        .footer-social a:hover svg { color: #fff; }
+        .footer-col h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+        .footer-col a {
+            display: block;
+            font-size: 0.88rem;
+            color: #94A3B8;
+            padding: 4px 0;
+            transition: color 0.3s;
+        }
+        .footer-col a:hover { color: #0D9488; }
+        .newsletter-input {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .newsletter-input input {
+            flex: 1;
+            padding: 10px 14px;
+            border-radius: 8px;
+            background: #1E293B;
+            color: #fff;
+            border: 1px solid #334155;
+            font-size: 0.88rem;
+        }
+        .newsletter-input input::placeholder { color: #64748B; }
+        .newsletter-input button {
+            padding: 10px 18px;
+            border-radius: 8px;
+            background: #0D9488;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.3s;
+            border: none;
+        }
+        .newsletter-input button:hover { background: #0F766E; }
+        .footer-bottom {
+            border-top: 1px solid #1E293B;
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.82rem;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .footer-bottom a { color: #94A3B8; transition: color 0.3s; }
+        .footer-bottom a:hover { color: #0D9488; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .hero-inner { grid-template-columns: 1fr; text-align: center; }
+            .hero-text p { margin-left: auto; margin-right: auto; }
+            .hero-ctas { justify-content: center; }
+            .trust-row { justify-content: center; }
+            .hero-image { max-width: 560px; margin: 0 auto; }
+            .features-grid { grid-template-columns: 1fr; max-width: 480px; margin-left: auto; margin-right: auto; }
+            .coaches-grid { grid-template-columns: 1fr; max-width: 480px; margin-left: auto; margin-right: auto; }
+            .program-content.active { grid-template-columns: 1fr; }
+            .levels-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+            .stats-bar { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: 180px 180px 180px; }
+            .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+            .price-card.featured { transform: none; }
+            .price-card.featured:hover { transform: translateY(-4px); }
+            .testimonials-grid { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .nav-links, .nav-cta { display: none; }
+            .hamburger { display: flex; z-index: 1001; }
+            .hero { padding: 120px 0 60px; }
+            .hero-text h1 { font-size: 2.2rem; }
+            .wod-inner { flex-direction: column; align-items: flex-start; text-align: left; }
+            .wod-divider { display: none; }
+            .wod-movements { flex-direction: column; width: 100%; }
+            .wod-scaling { align-self: flex-start; }
+            .program-tabs { flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+            .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 160px 160px 160px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon"></div>
+                <span class="nav-logo-text">FUNCTIONAL FITNESS LAB</span>
+            </a>
+            <div class="nav-links">
+                <a href="#programs">Programs</a>
+                <a href="#coaches">Coaches</a>
+                <a href="#community">Community</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary">Free Trial Class</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile overlay -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <a href="#programs" class="mobile-nav-link">Programs</a>
+        <a href="#coaches" class="mobile-nav-link">Coaches</a>
+        <a href="#community" class="mobile-nav-link">Community</a>
+        <a href="#pricing" class="mobile-nav-link">Pricing</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-nav-link">Free Trial Class</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-text fade-up">
+                    <span class="badge-pill badge-teal">All Levels Welcome</span>
+                    <h1>Train for <span>Life</span>, Not Just the Gym</h1>
+                    <p>Build real-world strength with functional movement patterns that make everything easier -- from carrying groceries to playing with your kids. Our scalable programs meet you exactly where you are, no matter your fitness level.</p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+                        <a href="#programs" class="btn btn-outline">View Programs</a>
+                    </div>
+                    <div class="trust-row">
+                        <div class="trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div class="trust-label"><strong>Certified</strong>Coaches</div>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <div class="trust-label"><strong>300+</strong>Members</div>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="trust-label"><strong>8 Years</strong>Operating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image fade-up">
+                    <div class="hero-image-accent"></div>
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=80" alt="Functional training in action at Functional Fitness Lab" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WOD BANNER ===== -->
+    <section class="wod-banner" id="wod">
+        <div class="container">
+            <div class="wod-inner">
+                <div class="wod-label">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div class="wod-label-text">
+                        <span>Today's WOD</span>
+                        <strong>"The Grinder"</strong>
+                    </div>
+                </div>
+                <div class="wod-divider"></div>
+                <div class="wod-movements" id="wodMovements">
+                    <span class="wod-movement">5 Deadlifts (225/155 lb)</span>
+                    <span class="wod-movement">10 Box Jumps (24/20 in)</span>
+                    <span class="wod-movement">15 Wall Balls (20/14 lb)</span>
+                    <span class="wod-movement">200m Run</span>
+                    <span class="wod-movement">5 Rounds</span>
+                </div>
+                <div class="wod-scaling" id="wodScaling">
+                    <button class="wod-scale-btn active" data-level="rx">Rx</button>
+                    <button class="wod-scale-btn" data-level="scaled">Scaled</button>
+                    <button class="wod-scale-btn" data-level="beginner">Beginner</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="about">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Why Functional Fitness Lab</span>
+                <h2 class="section-heading">Movement That Matters</h2>
+                <p class="section-subtext" style="margin:0 auto;">We combine sports science with a welcoming community to help you move better, feel stronger, and live without limits.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><circle cx="12" cy="2" r="1"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    </div>
+                    <h3>Functional Movement</h3>
+                    <p>Every exercise translates to real life. Push, pull, squat, carry, twist -- movements your body was designed to do. You will feel the difference when you lift a suitcase or chase your dog at the park.</p>
+                    <a href="#programs" class="feature-link">Learn more <span>&rarr;</span></a>
+                </div>
+                <div class="feature-card fade-up" style="transition-delay:0.1s">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <h3>Scalable for Everyone</h3>
+                    <p>Brand new to fitness or a seasoned athlete? Every single workout we program comes with three levels: Beginner, Scaled, and Rx. You always have a path that challenges you at just the right level.</p>
+                    <a href="#levels" class="feature-link">Learn more <span>&rarr;</span></a>
+                </div>
+                <div class="feature-card fade-up" style="transition-delay:0.2s">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    </div>
+                    <h3>Data-Driven Progress</h3>
+                    <p>Track every lift, every time, every rep. Our digital logging system shows you real progress over weeks and months. No guessing -- just clear evidence that your hard work is paying off.</p>
+                    <a href="#community" class="feature-link">Learn more <span>&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROGRAMS ===== -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <span class="section-label">Our Programs</span>
+            <h2 class="section-heading">Find Your Training Path</h2>
+            <p class="section-subtext">Five distinct programs, one supportive community. Every program scales to meet you where you are today and push you toward where you want to be.</p>
+
+            <div class="program-tabs" role="tablist">
+                <button class="program-tab active" data-tab="crossfit" role="tab">CrossFit WODs</button>
+                <button class="program-tab" data-tab="olympic" role="tab">Olympic Lifting</button>
+                <button class="program-tab" data-tab="mobility" role="tab">Mobility &amp; Recovery</button>
+                <button class="program-tab" data-tab="nutrition" role="tab">Nutrition Coaching</button>
+                <button class="program-tab" data-tab="opengym" role="tab">Open Gym</button>
+            </div>
+
+            <!-- CrossFit -->
+            <div class="program-content active" data-content="crossfit">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="CrossFit WOD session" loading="lazy">
+                </div>
+                <div class="program-info">
+                    <h3>CrossFit WODs</h3>
+                    <p>Our signature group classes combine constantly varied functional movements performed at high intensity. Every workout is different, every session is coached, and every movement scales to your ability.</p>
+                    <ul class="program-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Programmed daily with three scaling options</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Strength, conditioning, and gymnastics elements</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Warm-up, skill work, WOD, and cool-down every class</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Max 16 athletes per session for personal attention</li>
+                    </ul>
+                    <div class="program-meta">
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            Mon-Sat, 6 classes daily
+                        </div>
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Coach Marcus &amp; Coach Priya
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Try a Free Class</a>
+                </div>
+            </div>
+
+            <!-- Olympic Lifting -->
+            <div class="program-content" data-content="olympic">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800&q=80" alt="Olympic lifting training" loading="lazy">
+                </div>
+                <div class="program-info">
+                    <h3>Olympic Lifting</h3>
+                    <p>Master the snatch and clean &amp; jerk with dedicated technique sessions. Whether you want to compete or simply get stronger and more coordinated, our Olympic lifting program breaks complex movements into learnable progressions.</p>
+                    <ul class="program-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Progressive skill development from PVC pipe to barbell</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Video analysis for form feedback</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Periodized strength programming</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Optional competition prep track</li>
+                    </ul>
+                    <div class="program-meta">
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            Tue/Thu/Sat, 11am &amp; 5pm
+                        </div>
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Coach Jordan
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Try a Free Class</a>
+                </div>
+            </div>
+
+            <!-- Mobility -->
+            <div class="program-content" data-content="mobility">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80" alt="Mobility and recovery session" loading="lazy">
+                </div>
+                <div class="program-info">
+                    <h3>Mobility &amp; Recovery</h3>
+                    <p>Move better, recover faster, prevent injury. Our mobility sessions blend dynamic stretching, myofascial release, and corrective exercises to keep your body moving the way it should -- pain-free and unrestricted.</p>
+                    <ul class="program-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Foam rolling, lacrosse ball work, and banded stretches</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Joint-by-joint mobility assessments</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Perfect complement to WODs and lifting</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Great for desk-bound professionals</li>
+                    </ul>
+                    <div class="program-meta">
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            Mon/Wed/Fri, 12pm &amp; 6:30pm
+                        </div>
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Coach Priya
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Try a Free Class</a>
+                </div>
+            </div>
+
+            <!-- Nutrition -->
+            <div class="program-content" data-content="nutrition">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80" alt="Nutrition coaching and meal planning" loading="lazy">
+                </div>
+                <div class="program-info">
+                    <h3>Nutrition Coaching</h3>
+                    <p>Training is only half the equation. Our certified nutrition coaches build personalized plans that fuel your performance and fit your lifestyle -- no crash diets, no restrictions, just sustainable habits that work.</p>
+                    <ul class="program-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>1-on-1 macro and meal plan customization</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Weekly check-ins and adjustments</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Grocery lists and simple recipes</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Pairs with any training program</li>
+                    </ul>
+                    <div class="program-meta">
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            Flexible scheduling
+                        </div>
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Coach Sarah, RD
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                </div>
+            </div>
+
+            <!-- Open Gym -->
+            <div class="program-content" data-content="opengym">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=800&q=80" alt="Open gym with full equipment access" loading="lazy">
+                </div>
+                <div class="program-info">
+                    <h3>Open Gym</h3>
+                    <p>Already know your way around a barbell? Open Gym gives you full access to our facility, equipment, and programming boards so you can train on your own schedule. A coach is always nearby if you need guidance.</p>
+                    <ul class="program-features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Full access to all equipment and rigs</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Optional programming templates available</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bring-a-friend Saturdays</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Available during all operating hours</li>
+                    </ul>
+                    <div class="program-meta">
+                        <div class="program-meta-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            Mon-Fri 5am-9pm, Sat 7am-5pm, Sun 8am-2pm
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ALL LEVELS ===== -->
+    <section class="all-levels" id="levels">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Inclusive Programming</span>
+                <h2 class="section-heading" style="color:#fff;">Every Workout, Three Ways</h2>
+                <p class="section-subtext" style="margin:0 auto;">The same workout, adapted to three ability levels. You pick your track. Your coach guides you through it.</p>
+            </div>
+            <div class="levels-grid">
+                <!-- Beginner -->
+                <div class="level-card beginner fade-up">
+                    <div class="level-header">
+                        <span class="badge-pill badge-green">Beginner</span>
+                        <h4>Foundation Track</h4>
+                    </div>
+                    <div class="level-exercise"><span class="name">Deadlift</span><span class="detail">95 / 65 lb</span></div>
+                    <div class="level-exercise"><span class="name">Box Jump</span><span class="detail">Step-ups, 16 in</span></div>
+                    <div class="level-exercise"><span class="name">Wall Balls</span><span class="detail">10 / 6 lb</span></div>
+                    <div class="level-exercise"><span class="name">Run</span><span class="detail">100m jog or row</span></div>
+                    <div class="level-exercise"><span class="name">Rounds</span><span class="detail">3 Rounds</span></div>
+                </div>
+                <!-- Scaled -->
+                <div class="level-card scaled fade-up" style="transition-delay:0.1s">
+                    <div class="level-header">
+                        <span class="badge-pill badge-amber">Scaled</span>
+                        <h4>Performance Track</h4>
+                    </div>
+                    <div class="level-exercise"><span class="name">Deadlift</span><span class="detail">155 / 105 lb</span></div>
+                    <div class="level-exercise"><span class="name">Box Jump</span><span class="detail">20 / 16 in</span></div>
+                    <div class="level-exercise"><span class="name">Wall Balls</span><span class="detail">14 / 10 lb</span></div>
+                    <div class="level-exercise"><span class="name">Run</span><span class="detail">200m run</span></div>
+                    <div class="level-exercise"><span class="name">Rounds</span><span class="detail">4 Rounds</span></div>
+                </div>
+                <!-- Rx -->
+                <div class="level-card rx fade-up" style="transition-delay:0.2s">
+                    <div class="level-header">
+                        <span class="badge-pill badge-teal">Rx</span>
+                        <h4>Competition Track</h4>
+                    </div>
+                    <div class="level-exercise"><span class="name">Deadlift</span><span class="detail">225 / 155 lb</span></div>
+                    <div class="level-exercise"><span class="name">Box Jump</span><span class="detail">24 / 20 in</span></div>
+                    <div class="level-exercise"><span class="name">Wall Balls</span><span class="detail">20 / 14 lb</span></div>
+                    <div class="level-exercise"><span class="name">Run</span><span class="detail">200m sprint</span></div>
+                    <div class="level-exercise"><span class="name">Rounds</span><span class="detail">5 Rounds</span></div>
+                </div>
+            </div>
+            <p class="all-levels-message">You choose your level. <strong>We coach you through it.</strong></p>
+        </div>
+    </section>
+
+    <!-- ===== COACHES ===== -->
+    <section class="coaches" id="coaches">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Meet Your Coaches</span>
+                <h2 class="section-heading">Certified. Experienced. Here for You.</h2>
+                <p class="section-subtext" style="margin:0 auto;">Every coach on our team holds nationally recognized certifications and a genuine passion for helping people of all backgrounds reach their potential.</p>
+            </div>
+            <div class="coaches-grid">
+                <div class="coach-card fade-up">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&q=80" alt="Coach Marcus Rivera" loading="lazy">
+                    <div class="coach-body">
+                        <h3>Marcus Rivera</h3>
+                        <p class="coach-role">Head Coach &amp; Founder</p>
+                        <div class="coach-tags">
+                            <span class="coach-tag">CF-L3</span>
+                            <span class="coach-tag">USAW-L2</span>
+                            <span class="coach-tag">CSCS</span>
+                        </div>
+                        <p class="coach-specialty">Specialty: CrossFit programming, competition prep, and beginner onboarding</p>
+                        <span class="coach-exp">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            12 years coaching
+                        </span>
+                    </div>
+                </div>
+                <div class="coach-card fade-up" style="transition-delay:0.1s">
+                    <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=500&q=80" alt="Coach Priya Sharma" loading="lazy">
+                    <div class="coach-body">
+                        <h3>Priya Sharma</h3>
+                        <p class="coach-role">Mobility &amp; WOD Coach</p>
+                        <div class="coach-tags">
+                            <span class="coach-tag">CF-L2</span>
+                            <span class="coach-tag">FRC</span>
+                            <span class="coach-tag">RYT-200</span>
+                        </div>
+                        <p class="coach-specialty">Specialty: Mobility programming, injury prevention, and adaptive athletics</p>
+                        <span class="coach-exp">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            8 years coaching
+                        </span>
+                    </div>
+                </div>
+                <div class="coach-card fade-up" style="transition-delay:0.2s">
+                    <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=500&q=80" alt="Coach Jordan Okafor" loading="lazy">
+                    <div class="coach-body">
+                        <h3>Jordan Okafor</h3>
+                        <p class="coach-role">Olympic Lifting Coach</p>
+                        <div class="coach-tags">
+                            <span class="coach-tag">USAW-L2</span>
+                            <span class="coach-tag">CF-L2</span>
+                            <span class="coach-tag">NSCA-CPT</span>
+                        </div>
+                        <p class="coach-specialty">Specialty: Snatch and clean &amp; jerk technique, strength periodization</p>
+                        <span class="coach-exp">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            10 years coaching
+                        </span>
+                    </div>
+                </div>
+                <div class="coach-card fade-up" style="transition-delay:0.3s">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=500&q=80" alt="Coach Sarah Kim" loading="lazy">
+                    <div class="coach-body">
+                        <h3>Sarah Kim, RD</h3>
+                        <p class="coach-role">Nutrition Coach</p>
+                        <div class="coach-tags">
+                            <span class="coach-tag">RD</span>
+                            <span class="coach-tag">PN-L2</span>
+                            <span class="coach-tag">CF-L1</span>
+                        </div>
+                        <p class="coach-specialty">Specialty: Performance nutrition, sustainable habit building, body composition</p>
+                        <span class="coach-exp">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            6 years coaching
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMMUNITY ===== -->
+    <section class="community" id="community">
+        <div class="container">
+            <div style="text-align:center; margin-bottom:48px;">
+                <span class="section-label">Our Community</span>
+                <h2 class="section-heading">More Than a Gym</h2>
+                <p class="section-subtext" style="margin:0 auto;">We celebrate every PR, every first pull-up, every "I can't believe I did that" moment. This community lifts each other up -- literally and figuratively.</p>
+            </div>
+            <div class="stats-bar">
+                <div class="stat-card fade-up">
+                    <div class="stat-number" data-target="300">0</div>
+                    <div class="stat-label">Active Members</div>
+                </div>
+                <div class="stat-card fade-up" style="transition-delay:0.1s">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">WODs Completed</div>
+                </div>
+                <div class="stat-card fade-up" style="transition-delay:0.2s">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Community Events / Year</div>
+                </div>
+                <div class="stat-card fade-up" style="transition-delay:0.3s">
+                    <div class="stat-number">4.9<span style="font-size:0.6em;">&#9733;</span></div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=500&q=80" alt="Community workout event" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=500&q=80" alt="Members cheering each other" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&q=80" alt="Group training session" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=500&q=80" alt="Outdoor community WOD" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500&q=80" alt="Personal record celebration" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80" alt="Training with kettlebells" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Membership</span>
+                <h2 class="section-heading">Simple, Transparent Pricing</h2>
+                <p class="section-subtext" style="margin:0 auto;">No hidden fees, no long-term contracts. Start with a free trial and find the plan that fits your life.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Drop-In -->
+                <div class="price-card fade-up">
+                    <p class="price-name">Drop-In</p>
+                    <p class="price-amount"><sup>$</sup>25</p>
+                    <p class="price-period">per class</p>
+                    <div class="price-features">
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Any single group class
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Full coaching and scaling
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Performance tracking access
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Great for visitors and travelers
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+                <!-- Monthly -->
+                <div class="price-card featured fade-up" style="transition-delay:0.1s">
+                    <div class="price-badge-wrapper"><span class="price-badge-popular">Best Value</span></div>
+                    <p class="price-name">Monthly Unlimited</p>
+                    <p class="price-amount"><sup>$</sup>159</p>
+                    <p class="price-period">per month</p>
+                    <div class="price-features">
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Unlimited group classes
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Open Gym access included
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Mobility &amp; Recovery classes
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Community events access
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Cancel anytime
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-white">Start Free Trial</a>
+                </div>
+                <!-- Annual -->
+                <div class="price-card fade-up" style="transition-delay:0.2s">
+                    <p class="price-name">Annual</p>
+                    <p class="price-amount"><sup>$</sup>139</p>
+                    <p class="price-period">per month, billed yearly</p>
+                    <div class="price-features">
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Everything in Monthly
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Save $240 per year
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            2 free guest passes per month
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Priority class booking
+                        </div>
+                        <div class="price-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Free nutrition consultation
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Member Stories</span>
+                <h2 class="section-heading">Real People, Real Results</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-up">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p class="testimonial-text">I walked in unable to do a push-up. Eight months later I completed my first Rx workout. The coaches never made me feel behind -- they made me feel like I belonged from day one.</p>
+                    <div class="testimonial-stars">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Ana Gutierrez</strong>
+                        <p class="testimonial-meta">Member since 2023 &middot; CrossFit WODs</p>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-up" style="transition-delay:0.1s">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p class="testimonial-text">As a 58-year-old with two knee replacements, I never thought group fitness was for me. The beginner scaling options here changed everything. I am stronger now than I was at 40.</p>
+                    <div class="testimonial-stars">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Robert Chen</strong>
+                        <p class="testimonial-meta">Member since 2022 &middot; Mobility &amp; Recovery</p>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-up" style="transition-delay:0.2s">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p class="testimonial-text">The data tracking is addictive in the best way. Watching my deadlift go from 135 to 285 over a year, seeing it charted out -- that is real motivation. Plus this community is unmatched.</p>
+                    <div class="testimonial-stars">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Tasha Williams</strong>
+                        <p class="testimonial-meta">Member since 2021 &middot; Olympic Lifting</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-label">Get Started</span>
+                <h2 class="section-heading">Your First Class Is Free</h2>
+                <p class="section-subtext" style="margin:0 auto;">No commitment, no pressure. Just show up, move well, and see if this community is your fit.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3>Start Your Free Trial</h3>
+                    <p>Fill out the form and we will get you booked into your first class within 24 hours.</p>
+                    <form id="trialForm" onsubmit="return handleForm(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Which program interests you?</label>
+                            <select id="program" name="program" required>
+                                <option value="" disabled selected>Select a program</option>
+                                <option value="crossfit">CrossFit WODs</option>
+                                <option value="olympic">Olympic Lifting</option>
+                                <option value="mobility">Mobility &amp; Recovery</option>
+                                <option value="nutrition">Nutrition Coaching</option>
+                                <option value="opengym">Open Gym</option>
+                                <option value="unsure">Not sure yet</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Book My Free Class</button>
+                    </form>
+                </div>
+                <div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Visit Us</h4>
+                                <p>1240 Movement Way, Suite 100<br>Austin, TX 78701</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Call Us</h4>
+                                <p>(555) 347-8820</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Hours</h4>
+                                <p>Mon - Fri: 5:00 AM - 9:00 PM<br>Saturday: 7:00 AM - 5:00 PM<br>Sunday: 8:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Email</h4>
+                                <p>hello@functionalfitnesslab.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-badges">
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Free parking
+                            </span>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Bus Route 7 stop
+                            </span>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Bike racks available
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <div class="nav-logo-icon"></div>
+                        <span class="nav-logo-text">FUNCTIONAL FITNESS LAB</span>
+                    </a>
+                    <p>Train for life with scalable, community-driven functional fitness. All levels welcome, always.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.58 12 19.58 12 19.58s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.45z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Programs</h4>
+                    <a href="#programs">CrossFit WODs</a>
+                    <a href="#programs">Olympic Lifting</a>
+                    <a href="#programs">Mobility &amp; Recovery</a>
+                    <a href="#programs">Nutrition Coaching</a>
+                    <a href="#programs">Open Gym</a>
+                </div>
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <a href="#about">Why FFL</a>
+                    <a href="#coaches">Our Coaches</a>
+                    <a href="#levels">All Levels</a>
+                    <a href="#community">Community</a>
+                    <a href="#pricing">Pricing</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Connected</h4>
+                    <p style="font-size:0.88rem; margin-bottom:8px;">Get weekly WOD previews and community updates.</p>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                        <button type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Functional Fitness Lab. All rights reserved.</p>
+                <div style="display:flex; gap:20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== Navbar scroll shadow =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 20);
+        });
+
+        // ===== Mobile menu =====
+        const hamburger = document.getElementById('hamburger');
+        const overlay = document.getElementById('mobileOverlay');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = overlay.classList.contains('active') ? 'hidden' : '';
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ===== Program tabs =====
+        const tabs = document.querySelectorAll('.program-tab');
+        const contents = document.querySelectorAll('.program-content');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                contents.forEach(c => c.classList.remove('active'));
+                tab.classList.add('active');
+                document.querySelector(`[data-content="${tab.dataset.tab}"]`).classList.add('active');
+            });
+        });
+
+        // ===== WOD scaling toggle =====
+        const wodData = {
+            rx: ['5 Deadlifts (225/155 lb)', '10 Box Jumps (24/20 in)', '15 Wall Balls (20/14 lb)', '200m Run', '5 Rounds'],
+            scaled: ['5 Deadlifts (155/105 lb)', '10 Box Jumps (20/16 in)', '15 Wall Balls (14/10 lb)', '200m Run', '4 Rounds'],
+            beginner: ['5 Deadlifts (95/65 lb)', '10 Step-ups (16 in)', '10 Wall Balls (10/6 lb)', '100m Jog or Row', '3 Rounds']
+        };
+        document.querySelectorAll('.wod-scale-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.wod-scale-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const movements = document.getElementById('wodMovements');
+                const level = btn.dataset.level;
+                movements.innerHTML = wodData[level].map(m => `<span class="wod-movement">${m}</span>`).join('');
+            });
+        });
+
+        // ===== Fade-up on scroll (Intersection Observer) =====
+        const fadeEls = document.querySelectorAll('.fade-up');
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    fadeObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        fadeEls.forEach(el => fadeObserver.observe(el));
+
+        // ===== Animated stat counters =====
+        const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+        const statObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseInt(el.dataset.target);
+                    const duration = 2000;
+                    const start = performance.now();
+                    const animate = (now) => {
+                        const elapsed = now - start;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        const current = Math.floor(eased * target);
+                        el.textContent = current.toLocaleString() + (progress >= 1 ? '+' : '');
+                        if (progress < 1) requestAnimationFrame(animate);
+                    };
+                    requestAnimationFrame(animate);
+                    statObserver.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+        statNumbers.forEach(el => statObserver.observe(el));
+
+        // ===== Form handling =====
+        function handleForm(e) {
+            e.preventDefault();
+            const form = e.target;
+            const btn = form.querySelector('button[type="submit"]');
+            btn.textContent = 'Booking Confirmed!';
+            btn.style.background = '#10B981';
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.textContent = 'Book My Free Class';
+                btn.style.background = '';
+                btn.disabled = false;
+                form.reset();
+            }, 3000);
+            return false;
+        }
+    </script>
+</body>
+</html>
